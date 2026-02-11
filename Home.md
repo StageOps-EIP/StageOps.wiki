@@ -1,7 +1,7 @@
 # Bienvenue sur le wiki de StageOps !
 
 
-### <i> "Le ops il boîte pourtant je l'ai touché, à peine !" </i>
+#### <i> "Le ops il boîte pourtant je l'ai touché, à peine !" </i>
 
 Bienvenue sur le Wiki de StageOps, notre projet EIP. StageOps est une plateforme de gestion opérationnelle centralisée conçue pour sortir la régie technique du "Moyen Âge" (Excel, papier, silos d'information) et la faire entrer dans l'ère du pilotage par la donnée et du jumeau numérique dans le monde du théâtre.
 
