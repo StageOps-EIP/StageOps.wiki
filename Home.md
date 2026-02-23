@@ -29,7 +29,7 @@ Le wiki regroupe :
 - [[07 - Audit GreenIT (M6)]]
 - [[08 - Consolidation & Décision Finale (M6)]]
 - [[09 - Mapping RNCP / Epitech (M6)]]
-- [[10 - Annexes & Preuves]]
+- [[10 - Annexes & Preuves]] (https://github.com/StageOps-EIP/StageOps/wiki/10-%E2%80%90-Annexes-&-Preuves)
 
 ---
 
