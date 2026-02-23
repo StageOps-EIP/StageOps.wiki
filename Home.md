@@ -1,4 +1,4 @@
-# StageOps — Wiki Audit & Benchmarks [C2]
+# StageOps — Wiki Audit & Benchmarks
 
 ## Objectif
 Ce wiki centralise les résultats d’audit et de benchmark du projet **StageOps** (contexte multi-théâtres), afin de justifier les choix techniques et méthodologiques dans le dossier **[C2]**.
