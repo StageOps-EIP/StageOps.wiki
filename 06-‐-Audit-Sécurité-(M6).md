@@ -1,5 +1,3 @@
-# 06 - Audit Sécurité (M6)
-
 ## 1. Objectif
 Identifier les risques de sécurité majeurs de StageOps dans un contexte :
 - **terrain / mobilité**
