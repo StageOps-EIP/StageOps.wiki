@@ -26,7 +26,7 @@ Nous sommes un groupe d'étudiant passionnés qui cherchons à innover la techni
 
 # 📚 Documentation du projet
 
-- [C2 – Audit Fonctionnel & Méthodologie](../../wiki/C2-Audit-Fonctionnel-et-Methodologie)
+- [C2 – Audit Fonctionnel & Méthodologie](https://github.com/StageOps-EIP/StageOps/wiki/C2-%E2%80%90-Audit-Fonctionnel-&-M%C3%A9thodologie)
 # Pour suivre le déroulement du projet
 
 
