@@ -22,7 +22,14 @@ Nous sommes un groupe d'étudiant passionnés qui cherchons à innover la techni
 
 *** 
 
+---
+
+# 📚 Documentation du projet
+
+- [C2 – Audit Fonctionnel & Méthodologie](../../wiki/C2-Audit-Fonctionnel-et-Methodologie)
 # Pour suivre le déroulement du projet
+
+
 
 Pour suivre l'avancement de notre projet et consulter nos livrables, voici quelques liens pratiques:
 
