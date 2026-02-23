@@ -23,7 +23,7 @@ Le wiki regroupe :
 - [[01 - Audit Fonctionnel (M5)]]
 - [[02 - Benchmark Frontend 3D (M1)]]
 - [[03 - Benchmark Mobile Runtime & UX (M2)]]
-- [[04 - Benchmark Sync & Base Offline-First (M3)]]
+- [04 - Benchmark Sync & Base Offline-First (M3)](https://github.com/StageOps-EIP/StageOps/wiki/04-%E2%80%90-Benchmark-Sync-&-Base-Offline%E2%80%90First-(M3))
 - [05 - Benchmark Backend & Débit (M4)](https://github.com/StageOps-EIP/StageOps/wiki/05-%E2%80%90-Benchmark-Backend-&-D%C3%A9bit-(M4))
 - [06 - Audit Sécurité (M6)](https://github.com/StageOps-EIP/StageOps/wiki/06-%E2%80%90-Audit-S%C3%A9curit%C3%A9-(M6))
 - [07 - Audit GreenIT (M6)](https://github.com/StageOps-EIP/StageOps/wiki/07-%E2%80%90-Audit-GreenIT-(M6))
