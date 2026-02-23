@@ -27,7 +27,7 @@ Le wiki regroupe :
 - [[05 - Benchmark Backend & Débit (M4)]]
 - [[06 - Audit Sécurité (M6)]]
 - [[07 - Audit GreenIT (M6)]]
-- [[08 - Consolidation & Décision Finale (M6)]]
+- [08 - Consolidation & Décision Finale (M6)](https://github.com/StageOps-EIP/StageOps/wiki/08-%E2%80%90-Consolidation-&-D%C3%A9cision-Finale-(M6))
 - [09 - Mapping RNCP / Epitech (M6)](https://github.com/StageOps-EIP/StageOps/wiki/09-%E2%80%90-Mapping-RNCP---Epitech-(M6))
 - [10 - Annexes & Preuves](https://github.com/StageOps-EIP/StageOps/wiki/10-%E2%80%90-Annexes-&-Preuves)
 
