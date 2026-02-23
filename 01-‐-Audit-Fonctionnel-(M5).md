@@ -1,5 +1,3 @@
-# 01 - Audit Fonctionnel (M5)
-
 ## 1. Objectifs de l’audit
 L’audit fonctionnel vise à comprendre les pratiques réelles des régies techniques afin d’identifier :
 
