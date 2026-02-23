@@ -21,7 +21,7 @@ Le wiki regroupe :
 
 ## Navigation
 - [[01 - Audit Fonctionnel (M5)]]
-- [[02 - Benchmark Frontend 3D (M1)]]
+- [02 - Benchmark Frontend 3D (M1)](https://github.com/StageOps-EIP/StageOps/wiki/02-%E2%80%90-Benchmark-Frontend-3D-(M1))
 - [03 - Benchmark Mobile Runtime & UX (M2)](https://github.com/StageOps-EIP/StageOps/wiki/03-%E2%80%90-Benchmark-Mobile-Runtime-&-UX-(M2))
 - [04 - Benchmark Sync & Base Offline-First (M3)](https://github.com/StageOps-EIP/StageOps/wiki/04-%E2%80%90-Benchmark-Sync-&-Base-Offline%E2%80%90First-(M3))
 - [05 - Benchmark Backend & Débit (M4)](https://github.com/StageOps-EIP/StageOps/wiki/05-%E2%80%90-Benchmark-Backend-&-D%C3%A9bit-(M4))
