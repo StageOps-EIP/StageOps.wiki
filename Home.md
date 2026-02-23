@@ -1,38 +1,55 @@
-# Bienvenue sur le wiki de StageOps !
+# StageOps — Wiki Audit & Benchmarks [C2]
 
+## Objectif
+Ce wiki centralise les résultats d’audit et de benchmark du projet **StageOps** (contexte multi-théâtres), afin de justifier les choix techniques et méthodologiques dans le dossier **[C2]**.
 
-#### <i> "Le ops il boîte pourtant je l'ai touché, à peine !" </i>
+## Vue d’ensemble
+Le projet StageOps répond à un besoin terrain de gestion technique (inventaire, incidents, coordination), dans un environnement contraint :
+- zones blanches / réseau instable
+- murs épais / locaux techniques
+- pratiques fortement basées sur le papier et l’oral
+- besoin de simplicité et de fiabilité
 
-Bienvenue sur le Wiki de StageOps, notre projet EIP. StageOps est une plateforme de gestion opérationnelle centralisée conçue pour sortir la régie technique du "Moyen Âge" (Excel, papier, silos d'information) et la faire entrer dans l'ère du pilotage par la donnée et du jumeau numérique dans le monde du théâtre.
-
-***
-
-# Notre équipe !
-
-Nous sommes un groupe d'étudiant passionnés qui cherchons à innover la technique appliquée aux métiers du spectacle vivant.
-
-| Prénom NOM   | Rôle| GitHub |
-|--------------|-------------------|----------------|
-| Illan MASTEY  | à prévoir | [@IllanMSY](https://github.com/Shundays06) |
-| Quentin FUCHS  | à prevoir | [@QuentinFCS](https://github.com/Quentinf06) |
-| Hugo JANOW  | à prevoir | [@HugoJNW](https://github.com/HugoJanow) |
-| Josselino SILVA DA COSTA  | à prevoir | [@JosselinoSDC](https://github.com/cauyatech) |
-| Mathieu SIMON  | à prevoir | [@MathieuSMN](https://github.com/MathieuSim0) |
-| Erwan ROPARS |à prevoir| [@ErwanRPS](https://github.com/ErwanRPS)
-
-*** 
+Le wiki regroupe :
+- **Audit fonctionnel (M5)**
+- **Benchmarks techniques (M1, M2, M3, M4)**
+- **Audit Sécurité (M6)**
+- **Audit GreenIT (M6)**
+- **Consolidation & Mapping RNCP (M6)**
 
 ---
 
-# 📚 Documentation du projet
+## Navigation
+- [[01 - Audit Fonctionnel (M5)]]
+- [[02 - Benchmark Frontend 3D (M1)]]
+- [[03 - Benchmark Mobile Runtime & UX (M2)]]
+- [[04 - Benchmark Sync & Base Offline-First (M3)]]
+- [[05 - Benchmark Backend & Débit (M4)]]
+- [[06 - Audit Sécurité (M6)]]
+- [[07 - Audit GreenIT (M6)]]
+- [[08 - Consolidation & Décision Finale (M6)]]
+- [[09 - Mapping RNCP / Epitech (M6)]]
+- [[10 - Annexes & Preuves]]
 
-- [C2 – Audit Fonctionnel & Méthodologie](https://github.com/StageOps-EIP/StageOps/wiki/C2-%E2%80%90-Audit-Fonctionnel-&-M%C3%A9thodologie)
-# Pour suivre le déroulement du projet
+---
 
+## Décision finale (synthèse)
+### Stack recommandée (à ce stade)
+- **Backend API** : **Go Fiber** (meilleur compromis perf / latence / RAM)
+- **3D Web (si nécessaire)** : **Three.js + React Three Fiber**
+- **Architecture produit** : **Offline-first**, sync par **deltas**, sécurité renforcée (RBAC + chiffrement local + traçabilité)
 
+---
 
-Pour suivre l'avancement de notre projet et consulter nos livrables, voici quelques liens pratiques:
+## Statut des contributions
+- ✅ M1 (Frontend 3D) : benchmark reçu et consolidé
+- ⏳ M2 (Mobile Runtime/UX) : en attente d’intégration
+- ⏳ M3 (Sync/DB Offline-first) : en attente d’intégration
+- ✅ M4 (Backend & débit) : benchmark reçu et consolidé
+- ✅ M5 (Audit fonctionnel) : audit reçu et consolidé
+- ✅ M6 (Sécurité / GreenIT / Consolidation) : finalisé
 
-[Notre GitHub Project](https://github.com/orgs/StageOps-EIP/projects/2) qui vous permets de suivre nos tâches et du workflow agile.
+---
 
-Accèder à notre [Pitch Deck](https://eip.epitech.eu/project/1215) complet.
+## Contexte dossier [C2]
+Ce wiki constitue la base de preuve et de justification du **dossier final d’audit consolidé [C2]**.
