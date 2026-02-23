@@ -1,6 +1,6 @@
+# 01 - Audit Fonctionnel (M5)
 
 ## 1. Objectifs de l’audit
-
 L’audit fonctionnel vise à comprendre les pratiques réelles des régies techniques afin d’identifier :
 
 - les besoins opérationnels concrets ;
@@ -14,7 +14,6 @@ L’objectif est de documenter le **"Pourquoi" technique** guidant les choix de 
 ---
 
 ## 2. Méthodologie utilisée
-
 L’audit repose sur une approche qualitative combinant :
 
 - **entretiens semi-directifs** avec des professionnels du spectacle ;
@@ -28,14 +27,12 @@ Cette approche permet de comprendre les usages réels plutôt que les procédure
 
 ## 3. Entretiens terrain
 
-Un guide d’entretien de 20 à 30 minutes a été conçu pour recueillir des retours qualitatifs.
-
 ### Profil interviewé
 - Régisseur technique
 - 15 ans d’expérience
 - Théâtre : Théâtre de l'Alphabet (Nice)
 
-### Objectifs
+### Objectifs des entretiens
 - comprendre les habitudes de travail ;
 - identifier les outils utilisés ;
 - détecter les points de friction ;
@@ -58,20 +55,18 @@ Un guide d’entretien de 20 à 30 minutes a été conçu pour recueillir des re
 - Maintenance principalement réactive.
 - Absence de suivi structuré des incidents.
 
-👉 Forte dépendance à l’expérience humaine.
+👉 **Constat :** forte dépendance à l’expérience humaine.
 
 ---
 
 ## 5. Analyse d’incident type : panne en spectacle
 
-Observations :
-
+### Observations
 - Les dysfonctionnements sont détectés visuellement ou en exploitation.
 - Le diagnostic repose sur l’expérience du régisseur.
 - Il n’existe pas toujours d’historique des pannes.
 
-Risques associés :
-
+### Risques associés
 - perte de temps en diagnostic ;
 - répétition des incidents ;
 - dépendance aux connaissances individuelles.
@@ -79,17 +74,15 @@ Risques associés :
 ---
 
 ## 6. Communication et coordination
-
 - Les informations urgentes sont transmises oralement ou directement.
 - La coordination inter-équipes est informelle.
 - Des conflits d’usage du matériel peuvent survenir.
 
-👉 Fonctionnement en silos possible.
+👉 **Constat :** fonctionnement en silos possible.
 
 ---
 
 ## 7. Contraintes environnementales
-
 Les salles de spectacle présentent des contraintes spécifiques :
 
 - murs épais et structures métalliques perturbant les réseaux ;
@@ -98,14 +91,13 @@ Les salles de spectacle présentent des contraintes spécifiques :
 - faible luminosité ;
 - environnement technique dense.
 
-Ces contraintes limitent l’efficacité des solutions dépendantes du réseau.
+👉 **Impact :** ces contraintes limitent l’efficacité des solutions dépendantes du réseau.
 
 ---
 
 ## 8. Acceptabilité d’une solution numérique (Projection StageOps)
 
-Retours observés :
-
+### Retours observés
 - intérêt limité pour les interfaces complexes ;
 - préférence pour des outils simples et fiables ;
 - crainte liée à :
@@ -113,19 +105,19 @@ Retours observés :
   - la perte de temps,
   - la dépendance au réseau.
 
-👉 Une solution pertinente devra être :
-
-- simple,
-- utilisable hors ligne,
-- non intrusive,
-- complémentaire aux pratiques existantes.
+### Implications de conception
+Une solution pertinente devra être :
+- **simple**
+- **utilisable hors ligne**
+- **non intrusive**
+- **complémentaire aux pratiques existantes**
 
 ---
 
 ## 9. État actuel vs État cible
 
 | État actuel | État cible StageOps |
-|------------|------------|
+|------------|----------------------|
 | Gestion papier et mémoire | Centralisation numérique fiable |
 | Maintenance réactive | Maintenance préventive |
 | Communication informelle | Signalement instantané partagé |
@@ -135,21 +127,18 @@ Retours observés :
 ---
 
 ## 10. Conclusion
-
 L’audit fonctionnel met en évidence un écart entre les pratiques actuelles, largement empiriques, et le potentiel d’une solution numérique adaptée.
 
 Toute innovation devra respecter :
-
 - les contraintes physiques des lieux ;
 - les habitudes professionnelles ;
 - la nécessité de simplicité et de fiabilité.
 
 ---
 
-## Annexe A — Questionnaire d’entretien
-
+## Annexes
+### Annexe A — Questionnaire d’entretien
 (À ajouter ici si nécessaire)
 
-## Annexe B — Notes d’entretien
-
+### Annexe B — Notes d’entretien
 (Notes synthétiques anonymisées)
