@@ -1,4 +1,7 @@
+# C2 – Audit Fonctionnel & Méthodologie
+
 ## 1. Objectifs de l’audit
+
 L’audit fonctionnel vise à comprendre les pratiques réelles des régies techniques afin d’identifier :
 
 - les besoins opérationnels concrets ;
@@ -12,12 +15,13 @@ L’objectif est de documenter le **"Pourquoi" technique** guidant les choix de 
 ---
 
 ## 2. Méthodologie utilisée
+
 L’audit repose sur une approche qualitative combinant :
 
 - **entretiens semi-directifs** avec des professionnels du spectacle ;
 - **observation des pratiques terrain** ;
-- analyse d’**incidents techniques typiques** ;
-- identification des **contraintes physiques et réseau** propres aux salles de spectacle.
+- analyse d’incidents techniques typiques ;
+- identification des contraintes physiques et réseau propres aux salles de spectacle.
 
 Cette approche permet de comprendre les usages réels plutôt que les procédures théoriques.
 
@@ -25,62 +29,94 @@ Cette approche permet de comprendre les usages réels plutôt que les procédure
 
 ## 3. Entretiens terrain
 
-### Profil interviewé
-- Régisseur technique
-- 15 ans d’expérience
-- Théâtre : Théâtre de l'Alphabet (Nice)
+Un guide d’entretien de 20 à 30 minutes a été utilisé pour recueillir des retours qualitatifs.
 
-### Objectifs des entretiens
-- comprendre les habitudes de travail ;
-- identifier les outils utilisés ;
-- détecter les points de friction ;
-- analyser la communication entre équipes ;
-- évaluer la perception d’une solution numérique.
+### Profil 1 — Régisseur expérimenté
+- 15 ans d’expérience
+- Théâtre : : Théâtre de l'alphabet (Nice)
+- Préférence forte pour les méthodes papier
+- Utilisation : Sunlite Suite 2
+
+### Profil 2 — Régisseuse débutante
+- 6 mois d’expérience
+- Régie lumière & multimédia
+- Théâtre : : Théâtre de la cité (Nice)
+- Utilisation :
+  - DLight
+  - QLab
+  - boîtier Ntek
+
+👉 Ce double profil permet de comparer :
+- pratiques expertes empiriques,
+- pratiques récentes plus numérisées.
 
 ---
 
 ## 4. Analyse des pratiques réelles
 
 ### Outils et organisation
-- Utilisation du logiciel **Sunlite Suite 2** pour la gestion lumière.
-- Préférence pour la **conduite papier** pendant les spectacles.
-- Inventaires et costumes suivis sur listes papier.
-- Préparation souvent réalisée de mémoire.
-- Peu de formalisation lorsque du matériel tombe en panne.
 
-### Gestion des pannes
-- Détection visuelle immédiate.
-- Maintenance principalement réactive.
-- Absence de suivi structuré des incidents.
+**Régisseur expérimenté**
+- conduite papier préférée pendant le spectacle ;
+- inventaires suivis sur listes papier ;
+- préparation souvent réalisée de mémoire ;
+- peu de traçabilité des pannes.
 
-👉 **Constat :** forte dépendance à l’expérience humaine.
+**Régisseuse débutante**
+- utilisation d’outils numériques pour le pilotage (DLight + QLab) ;
+- organisation plus structurée ;
+- dépendance aux checklists pour sécuriser les montages.
+
+👉 Malgré la différence d’expérience, les deux profils rencontrent des difficultés similaires concernant la gestion du matériel.
 
 ---
 
-## 5. Analyse d’incident type : panne en spectacle
+## 5. Point de douleur principal : inventaires & check-ups
 
-### Observations
-- Les dysfonctionnements sont détectés visuellement ou en exploitation.
-- Le diagnostic repose sur l’expérience du régisseur.
-- Il n’existe pas toujours d’historique des pannes.
+Les deux entretiens convergent vers un problème central :
 
-### Risques associés
-- perte de temps en diagnostic ;
-- répétition des incidents ;
+### Inventaire matériel
+- suivi incomplet ou non mis à jour ;
+- difficulté à localiser rapidement un équipement ;
 - dépendance aux connaissances individuelles.
 
----
+### Check-ups techniques
+- absence de procédure standardisée ;
+- oublis possibles lors des montages ;
+- perte de temps lors des vérifications.
 
-## 6. Communication et coordination
-- Les informations urgentes sont transmises oralement ou directement.
-- La coordination inter-équipes est informelle.
-- Des conflits d’usage du matériel peuvent survenir.
-
-👉 **Constat :** fonctionnement en silos possible.
+👉 Ce point constitue le **principal levier d’amélioration identifié**.
 
 ---
 
-## 7. Contraintes environnementales
+## 6. Gestion des pannes et incidents
+
+Observations :
+
+- détection visuelle immédiate des dysfonctionnements ;
+- maintenance principalement réactive ;
+- absence d’historique structuré des incidents.
+
+Risques associés :
+
+- répétition des pannes ;
+- diagnostic plus lent ;
+- dépendance à la présence d’un technicien expérimenté.
+
+---
+
+## 7. Communication et coordination
+
+- transmission orale des informations urgentes ;
+- coordination informelle entre équipes ;
+- risques de conflits d’usage du matériel.
+
+👉 Fonctionnement en silos possible.
+
+---
+
+## 8. Contraintes environnementales
+
 Les salles de spectacle présentent des contraintes spécifiques :
 
 - murs épais et structures métalliques perturbant les réseaux ;
@@ -89,54 +125,60 @@ Les salles de spectacle présentent des contraintes spécifiques :
 - faible luminosité ;
 - environnement technique dense.
 
-👉 **Impact :** ces contraintes limitent l’efficacité des solutions dépendantes du réseau.
+Ces contraintes limitent l’efficacité des solutions dépendantes du réseau.
 
 ---
 
-## 8. Acceptabilité d’une solution numérique (Projection StageOps)
+## 9. Acceptabilité d’une solution numérique (Projection StageOps)
 
-### Retours observés
-- intérêt limité pour les interfaces complexes ;
-- préférence pour des outils simples et fiables ;
-- crainte liée à :
-  - la complexité d’utilisation,
-  - la perte de temps,
-  - la dépendance au réseau.
+Retours observés :
 
-### Implications de conception
-Une solution pertinente devra être :
-- **simple**
-- **utilisable hors ligne**
-- **non intrusive**
-- **complémentaire aux pratiques existantes**
+- les régisseurs expérimentés privilégient la simplicité et la fiabilité ;
+- les profils plus récents sont ouverts au numérique mais recherchent des outils pratiques ;
+- craintes principales :
+  - complexité d’utilisation,
+  - perte de temps,
+  - dépendance au réseau.
+
+👉 Une solution pertinente devra être :
+
+- simple et rapide ;
+- utilisable hors ligne ;
+- adaptée aux conditions terrain ;
+- centrée sur les inventaires et check-ups.
 
 ---
 
-## 9. État actuel vs État cible
+## 10. État actuel vs État cible
 
 | État actuel | État cible StageOps |
-|------------|----------------------|
-| Gestion papier et mémoire | Centralisation numérique fiable |
+|------------|------------|
+| Inventaires papier ou incomplets | Inventaire centralisé et accessible |
+| Vérifications non standardisées | Check-ups guidés et sécurisés |
 | Maintenance réactive | Maintenance préventive |
 | Communication informelle | Signalement instantané partagé |
-| Inventaires statiques | Suivi dynamique du matériel |
 | Dépendance à l’expertise individuelle | Capitalisation des connaissances |
 
 ---
 
-## 10. Conclusion
-L’audit fonctionnel met en évidence un écart entre les pratiques actuelles, largement empiriques, et le potentiel d’une solution numérique adaptée.
+## 11. Conclusion
 
-Toute innovation devra respecter :
-- les contraintes physiques des lieux ;
-- les habitudes professionnelles ;
-- la nécessité de simplicité et de fiabilité.
+L’audit fonctionnel met en évidence que, quel que soit le niveau d’expérience, la gestion des inventaires et des check-ups constitue le principal point de friction opérationnel.
+
+Une solution comme StageOps devra prioritairement :
+
+- sécuriser les vérifications techniques ;
+- centraliser l’information matériel ;
+- réduire la dépendance à la mémoire humaine ;
+- rester simple et fiable dans un environnement contraint.
 
 ---
 
-## Annexes
-### Annexe A — Questionnaire d’entretien
-(À ajouter ici si nécessaire)
+## Annexe — Synthèse des entretiens
 
-### Annexe B — Notes d’entretien
-(Notes synthétiques anonymisées)
+Entretiens qualitatifs réalisés auprès de :
+
+- un régisseur expérimenté (15 ans d’expérience) ;
+- une régisseuse débutante (6 mois d’expérience).
+
+Objectif : identifier les besoins communs et divergents afin d’orienter la conception de StageOps.
