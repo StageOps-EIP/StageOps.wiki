@@ -140,7 +140,7 @@ Pull Request obligatoire avant merge avec :
 ```bash
 git clone <repo-frontend-web>
 git clone <repo-api-go>
-
+```
 ## 7. Lancement via Docker
 
 Le projet est conteneurisé afin de garantir une installation reproductible sur tous les environnements.
@@ -149,3 +149,4 @@ Le projet est conteneurisé afin de garantir une installation reproductible sur 
 
 ```bash
 docker-compose up --build
+```
