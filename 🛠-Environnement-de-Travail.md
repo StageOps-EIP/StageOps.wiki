@@ -151,7 +151,8 @@ Le projet est conteneurisé afin de garantir une installation reproductible sur 
 docker-compose up --build
 ```
 
-Services disponibles
+ 
+### Services disponibles
 
 Une fois les conteneurs démarrés :
 
