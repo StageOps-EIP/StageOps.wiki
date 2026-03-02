@@ -37,6 +37,18 @@ L’environnement de travail de **StageOps** est conçu pour garantir :
 - macOS Ventura+  
 - Ubuntu 22.04 LTS  
 
+### 3.1 Éditeur / IDE
+
+- **Visual Studio Code** pour le développement Web et Mobile  
+- **IntelliJ IDEA / GoLand** pour le backend Go (optionnel selon le développeur)  
+
+#### Extensions VSCode recommandées
+
+- ESLint  
+- Prettier  
+- Docker  
+- PouchDB Snippets
+
 ---
 
 ## 4. Stack Technique
