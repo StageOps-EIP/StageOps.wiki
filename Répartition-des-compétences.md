@@ -2,7 +2,7 @@
 
 | Alias | Prénom  |
 |-------|---------|
-| M1    | Jos     |
+| M1    | Josselino     |
 | M2    | Hugo    |
 | M3    | Erwan   |
 | M4    | Illan   |
