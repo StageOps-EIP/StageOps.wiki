@@ -152,9 +152,7 @@ docker-compose up --build
 ```
 
  
-### Services disponibles
-
-Une fois les conteneurs démarrés :
+### Services disponibles une fois les conteneurs démarrés :
 
 API → http://localhost:8080
 
