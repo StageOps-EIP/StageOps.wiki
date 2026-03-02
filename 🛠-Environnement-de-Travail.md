@@ -167,3 +167,29 @@ COUCHDB_URL=http://admin:password@localhost:5984
 API_PORT=8080
 REPLICATION_MODE=live
 ```
+## 9. Normes & Bonnes Pratiques
+
+ESLint + Prettier pour le formatage automatique
+
+Convention de nommage en anglais
+
+Code review obligatoire avant merge
+
+Tests unitaires pour les fonctions critiques
+
+Tests de synchronisation simulée (multi-terminaux)
+
+## 10. Procédure de Test Offline-First
+
+### Lancer l’application
+
+### Activer le mode avion
+
+### Modifier l’état d’un équipement
+
+### Désactiver le mode avion
+
+### Vérifier la synchronisation automatique vers le serveur
+
+Objectif : garantir l’intégrité des données même après 1h de déconnexion.
+
