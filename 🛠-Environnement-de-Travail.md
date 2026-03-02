@@ -1,4 +1,3 @@
-# 🛠 Environnement de Travail
 
 ## 1. Objectif
 
