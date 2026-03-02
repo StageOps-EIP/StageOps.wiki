@@ -150,3 +150,21 @@ Le projet est conteneurisé afin de garantir une installation reproductible sur 
 ```bash
 docker-compose up --build
 ```
+
+Services disponibles
+
+Une fois les conteneurs démarrés :
+
+API → http://localhost:8080
+
+CouchDB → http://localhost:5984
+
+Frontend Web → http://localhost:5173
+
+## 8. Variables d’environnement (.env)
+
+```bash
+COUCHDB_URL=http://admin:password@localhost:5984
+API_PORT=8080
+REPLICATION_MODE=live
+```
