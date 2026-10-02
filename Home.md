@@ -11,6 +11,8 @@ Le projet StageOps répond à un besoin terrain de gestion technique (inventaire
 - besoin de simplicité et de fiabilité
 
 Le wiki regroupe :
+- **Documentation des fonctionnalités livrées**
+- **Méthodologie et traçabilité du développement**
 - **Audit fonctionnel (M5)**
 - **Benchmarks techniques (M1, M2, M3, M4)**
 - **Audit Sécurité (M6)**
@@ -20,6 +22,8 @@ Le wiki regroupe :
 ---
 
 ## Navigation
+- [Feature Web - Scénario d’incident persistant](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Sc%C3%A9nario-d%E2%80%99incident-persistant)
+- [Méthodologie de travail](https://github.com/StageOps-EIP/StageOps/blob/main/METHODOLOGIE_PROJET.md)
 - [01 - Audit Fonctionnel (M5)](https://github.com/StageOps-EIP/StageOps/wiki/01-%E2%80%90-Audit-Fonctionnel-(M5))
 - [02 - Benchmark Frontend 3D (M1)](https://github.com/StageOps-EIP/StageOps/wiki/02-%E2%80%90-Benchmark-Frontend-3D-(M1))
 - [03 - Benchmark Mobile Runtime & UX (M2)](https://github.com/StageOps-EIP/StageOps/wiki/03-%E2%80%90-Benchmark-Mobile-Runtime-&-UX-(M2))
