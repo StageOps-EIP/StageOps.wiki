@@ -95,15 +95,20 @@ Dans StageOps, l’impact GreenIT principal ne vient pas seulement du framework,
 ---
 
 ## 4.2 Recommandation obligatoire : Sync par deltas
-Le client et le serveur n’échangent **que les changements** depuis le dernier curseur.
+Le client et le serveur n’échangent **que les changements** depuis le dernier point de contrôle.
 
-### Schéma recommandé (minimum)
-- `last_sync_cursor`
-- `batch_id` (idempotence)
-- `operations[]` (create/update/delete)
-- `entity_version`
-- `updated_at`
-- `checksum`
+### Mise en œuvre avec PouchDB / CouchDB
+La réplication PouchDB ↔ CouchDB retenue par le projet fournit ces mécanismes :
+
+| Besoin | Mécanisme PouchDB / CouchDB |
+|---|---|
+| Reprendre depuis la dernière synchronisation | point de contrôle `_local` + `_changes?since=…` |
+| Ne transférer que ce qui manque | `_revs_diff`, puis `_bulk_get` / `_bulk_docs` |
+| Idempotence | identifiant de révision (`_rev`) : renvoyer une révision connue ne crée pas de doublon |
+| Version de chaque entité | arbre de révisions du document |
+| Suppression | document marqué `_deleted` |
+
+État au 15/10/2026 : non implémenté, voir [Migration PouchDB / CouchDB](https://github.com/StageOps-EIP/StageOps/wiki/Migration-PouchDB-CouchDB).
 
 ---
 
@@ -122,6 +127,8 @@ Le client et le serveur n’échangent **que les changements** depuis le dernier
 ## 5. KPI GreenIT à suivre
 
 ### 5.1 KPI Front
+Mesure actuelle du build Web ([Architecture Web](https://github.com/StageOps-EIP/StageOps/wiki/Architecture-Web)) : entrée JS de 292 Ko et chunk 3D chargé à la demande de 986 Ko (minifiés, non gzippés). Ces chiffres ne sont pas comparables aux ~168 kB gzippés du benchmark M1, mesurés sur une scène de test minimale.
+
 - Budget JS (kB gzippés) par écran
 - TTI (4G simulée)
 - FCP

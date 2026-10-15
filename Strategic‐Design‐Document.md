@@ -99,9 +99,11 @@ Objectif : garantir un temps de chargement optimal sur les réseaux de théâtre
 
 ### Sécurité
 
-- TLS 1.3
-- Résolution automatique des conflits via CRDTs
-- Intégrité garantie en synchronisation asynchrone
+- TLS 1.3 (imposé par le reverse proxy Caddy du déploiement backend)
+- Détection des modifications concurrentes par les révisions CouchDB ; résolution applicative, par règle métier selon le type de document
+- Intégrité de la synchronisation asynchrone à valider par le protocole M3
+
+> État au 15/10/2026 : la réplication PouchDB ↔ CouchDB n'est pas encore implémentée. Voir [Migration PouchDB / CouchDB](https://github.com/StageOps-EIP/StageOps/wiki/Migration-PouchDB-CouchDB).
 
 ---
 
@@ -113,14 +115,23 @@ StageOps repose sur une architecture **microservices organisée en Polyrepo**, g
 
 | Composant | Technologie | Rôle |
 |------------|------------|------|
-| Frontend Web | React + Three.js | Cockpit 3D pour la planification |
+| Frontend Web | React + Three.js + PouchDB | Cockpit 3D pour la planification & base locale |
 | Frontend Mobile | React Native + PouchDB | Vue terrain 2D & base locale embarquée |
 | Backend API | Go Fiber | Orchestration haute performance |
-| Source de vérité | CouchDB | Réplication native vers mobiles |
+| Source de vérité | CouchDB | Réplication native vers les clients Web et Mobile |
+
+> PouchDB est la base locale cible. État actuel : `localStorage` côté Web, prototype SQLite côté Mobile. Voir [Migration PouchDB / CouchDB](https://github.com/StageOps-EIP/StageOps/wiki/Migration-PouchDB-CouchDB).
 
 ## 3.2 Performance
 
-- Backend capable de gérer jusqu’à **170 000 requêtes par seconde**
+Mesures du [benchmark M4](https://github.com/StageOps-EIP/StageOps/wiki/05-%E2%80%90-Benchmark-Backend-&-D%C3%A9bit-(M4)), conteneur limité à 2 vCPU et 512 MB :
+
+- environ **1 170 requêtes par seconde** soutenues sans aucun échec ;
+- latence moyenne de **0,28 ms** et P95 de **0,52 ms** ;
+- environ **205 MB** de RAM.
+
+La charge du test était la même pour tous les frameworks : la capacité maximale du backend n'a pas encore été mesurée.
+
 - Scalabilité horizontale
 - Indépendance des services
 
@@ -181,6 +192,8 @@ Fournisseurs envisagés :
 - DigitalOcean  
 - Kamatera  
 
+> À arbitrer : DigitalOcean et Kamatera ne sont pas des hébergeurs français. Si l'exigence de cloud souverain français (section 2.3) est maintenue, le fournisseur retenu doit la respecter.
+
 ### Backups
 
 - Stockage objet compatible S3
@@ -198,15 +211,18 @@ Réplication bidirectionnelle :
 localDB.sync(remoteDB, { live: true, retry: true })
 ```
 
-### CRDT
+Cible, non implémentée au 15/10/2026 : voir [Migration PouchDB / CouchDB](https://github.com/StageOps-EIP/StageOps/wiki/Migration-PouchDB-CouchDB).
 
-- Convergence automatique de l’état
-- Résolution mathématique des conflits
+### Conflits
+
+- CouchDB détecte les modifications concurrentes grâce aux révisions de chaque document.
+- Un gagnant déterministe est choisi ; les versions perdantes restent disponibles dans `_conflicts`.
+- La résolution est applicative : une règle métier par type de document, à définir et à tester. Ce n'est pas un mécanisme CRDT.
 
 ### GreenIT — Delta Sync
 
-- Synchronisation différentielle
-- Réduction estimée de 60 % de la bande passante
+- Synchronisation différentielle : la réplication reprend depuis le dernier point de contrôle et n'envoie que les révisions manquantes
+- Réduction estimée de 60 % de la bande passante (estimation, à mesurer avec le protocole M3)
 
 ---
 
@@ -260,7 +276,7 @@ Modèle JSON liant UUID et coordonnées cartésiennes :
 
 | Risque | Criticité | Mitigation |
 |---------|-----------|------------|
-| Corruption après déconnexion prolongée | 10 | CRDT + tests d’intégration + accompagnement utilisateurs |
+| Corruption après déconnexion prolongée | 10 | Détection des conflits par révisions CouchDB + règles de résolution métier + tests d’intégration + accompagnement utilisateurs |
 
 ---
 
@@ -269,7 +285,7 @@ Modèle JSON liant UUID et coordonnées cartésiennes :
 L’Offline-First est une stratégie de continuité :
 
 - Zéro arrêt de service pendant les directs
-- Optimisation bundle frontend (168 kB)
+- Optimisation bundle frontend : Three.js pèse ~168 kB gzippé sur la scène de benchmark M1 ; le build Web réel produit une entrée de 292 Ko et un chunk 3D chargé à la demande de 986 Ko (minifiés, non gzippés, [Architecture Web](https://github.com/StageOps-EIP/StageOps/wiki/Architecture-Web)). Le poids de la 3D reste une dette.
 - Synchronisation différentielle
 - Réduction de l’empreinte réseau
 

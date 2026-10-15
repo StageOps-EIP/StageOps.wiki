@@ -35,7 +35,7 @@ Le benchmark 3D web montre :
 
 ### 2.3 Contrainte performance backend (M4)
 Le benchmark backend montre :
-- **Go Fiber** meilleur compromis global (RPS / latence / RAM)
+- **Go Fiber** meilleur compromis latence / RAM à charge égale (le test n'a pas mesuré la capacité maximale)
 - **Rust** excellent en perf pure
 - **Fastify** meilleur choix Node
 - **Express** moins favorable sur latence + RAM
@@ -73,7 +73,7 @@ Leviers majeurs :
 ✅ **Go Fiber**
 
 **Pourquoi**
-- excellent débit
+- débit suffisant à la charge testée (~1 170 RPS, 0 % d'échec)
 - faible latence
 - faible RAM
 - bon alignement GreenIT
@@ -98,10 +98,22 @@ Leviers majeurs :
 
 ---
 
-## 3.3 Architecture produit
+## 3.3 Base de données & synchronisation
+✅ **CouchDB** (serveur) + **PouchDB** (local Web et Mobile)
+
+**Pourquoi**
+- réplication native entre la base locale et la base serveur
+- fonctionnement hors ligne complet sur chaque appareil
+- CouchDB déjà utilisé par l'API Go
+
+**État** : CouchDB est en place côté serveur ; PouchDB et la réplication restent à implémenter, et le benchmark M3 doit encore valider ce choix par des mesures. Voir [Migration PouchDB / CouchDB](https://github.com/StageOps-EIP/StageOps/wiki/Migration-PouchDB-CouchDB).
+
+---
+
+## 3.4 Architecture produit
 ✅ **Offline-first obligatoire**  
-✅ **Synchronisation par deltas**  
-✅ **Idempotence + gestion des conflits**  
+✅ **Synchronisation par deltas** (réplication PouchDB / CouchDB)  
+✅ **Idempotence + gestion des conflits** (révisions CouchDB + règles métier)  
 ✅ **UI simple / non intrusive** (conforme audit M5)
 
 ---
@@ -130,7 +142,7 @@ Leviers majeurs :
 
 ### Phase 1 — Fondation (P0)
 - API Go Fiber (squelette + auth)
-- Modèle de sync delta (batch, cursor, idempotence)
+- Réplication PouchDB ↔ CouchDB authentifiée par l'API Go (voir [Migration PouchDB / CouchDB](https://github.com/StageOps-EIP/StageOps/wiki/Migration-PouchDB-CouchDB))
 - RBAC de base
 - Journal d’audit
 - Chiffrement local mobile/tablette
@@ -155,6 +167,7 @@ Le projet StageOps doit être conçu comme un **outil terrain fiable**, pas seul
 La meilleure direction consolidée à ce stade est :
 - **Backend : Go Fiber**
 - **Frontend 3D : Three.js + R3F**
+- **Données : CouchDB + PouchDB**
 - **Architecture : offline-first + delta sync**
 - **Sécurité : centrée sur sync, RBAC, chiffrement local**
 - **GreenIT : bundle léger + backend efficient + transferts minimisés**

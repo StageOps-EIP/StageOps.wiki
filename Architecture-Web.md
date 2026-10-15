@@ -40,7 +40,7 @@ Parcours navigateur vérifiés sur le build local :
 
 ## Limites
 
-Le conducteur et l’équipe lisent encore des fixtures historiques. L’auth, le thème, les préférences et l’éditeur conservent leurs adaptateurs. La synchronisation multi-utilisateur, l’arbitrage inter-onglets, la provenance des causes À vérifier et les tests de parcours navigateur en CI ne sont pas livrés par ce lot.
+Le workspace est stocké en `localStorage` ; l’adaptateur PouchDB prévu par l’ADR-0001 reste à écrire derrière le même contrat de repository ([Migration PouchDB / CouchDB](https://github.com/StageOps-EIP/StageOps/wiki/Migration-PouchDB-CouchDB)). Le conducteur et l’équipe lisent encore des fixtures historiques. L’auth, le thème, les préférences et l’éditeur conservent leurs adaptateurs. La synchronisation multi-utilisateur, l’arbitrage inter-onglets, la provenance des causes À vérifier et les tests de parcours navigateur en CI ne sont pas livrés par ce lot.
 
 ## Contribuer
 

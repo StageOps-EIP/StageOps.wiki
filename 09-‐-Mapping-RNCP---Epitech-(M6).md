@@ -35,8 +35,8 @@ Relier les travaux de l’équipe (M1 à M6) aux compétences visées dans le do
 | Audit Sécurité (M6) | Identifier les menaces et définir des protections | ✅ Fait |
 | Audit GreenIT (M6) | Évaluer la sobriété numérique et proposer des optimisations | ✅ Fait |
 | Consolidation & Décision Finale (M6) | Argumenter une architecture cible cohérente | ✅ Fait |
-| Benchmark Mobile (M2) | UX runtime / batterie / fluidité terrain | ⏳ À intégrer |
-| Benchmark Sync/DB (M3) | Synchronisation offline-first / conflits / fiabilité | ⏳ À intégrer |
+| Benchmark Mobile (M2) | UX runtime / batterie / fluidité terrain | ⏳ Estimations rédigées, mesures sur appareils à réaliser |
+| Benchmark Sync/DB (M3) | Synchronisation offline-first / conflits / fiabilité | ⏳ Protocole de validation PouchDB/CouchDB rédigé, mesures à réaliser |
 
 ---
 

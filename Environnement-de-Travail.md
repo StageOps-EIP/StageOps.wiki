@@ -64,6 +64,8 @@ Objectifs techniques :
 - Bundle < 200 kB (gzipped)  
 - Maintien de 60 FPS avec jusqu’à 500 objets 3D  
 
+Mesure actuelle : entrée JS de 292 Ko et chunk 3D chargé à la demande de 986 Ko (minifiés, non gzippés). L’objectif de bundle n’est pas encore atteint pour la 3D ; voir [Architecture Web](https://github.com/StageOps-EIP/StageOps/wiki/Architecture-Web).
+
 ---
 
 ### Application Mobile
@@ -102,6 +104,8 @@ Fonctionnement :
 - Synchronisation bidirectionnelle automatique  
 - Réplication des deltas uniquement  
 - Objectif : 0 % de perte de données  
+
+État actuel : CouchDB est utilisé par l’API ; côté clients, le Web stocke en `localStorage` et le mobile dans un prototype SQLite. La réplication PouchDB n’est pas encore en place. Voir [Migration PouchDB / CouchDB](https://github.com/StageOps-EIP/StageOps/wiki/Migration-PouchDB-CouchDB).
 
 ---
 

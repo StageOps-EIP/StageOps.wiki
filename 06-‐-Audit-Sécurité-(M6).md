@@ -40,7 +40,7 @@ Approche utilisée :
 |---|---|---|---|---|---|---|
 | S1 | Écrasement lors de synchro | Deux techniciens modifient le même item hors ligne | Perte de données / incohérences | Élevée | **Critique** | Versionnage, détection de conflits, UI de résolution |
 | S2 | Payload sync altéré | Bug client/API envoie un batch corrompu | Corruption en base | Moyenne | **Élevé** | Validation schéma stricte, transactions, checksum |
-| S3 | Replay de sync | Même batch renvoyé plusieurs fois (réseau instable) | Duplicats / états faux | Moyenne | **Élevé** | Idempotence (`batch_id`), anti-rejeu |
+| S3 | Replay de sync | Même batch renvoyé plusieurs fois (réseau instable) | Duplicats / états faux | Moyenne | **Élevé** | Idempotence par les révisions et points de contrôle de la réplication PouchDB/CouchDB |
 | S4 | Incompatibilité de schéma | Client ancien envoie format obsolète | Données invalides / erreurs | Moyenne | **Élevé** | Version de protocole, compatibilité ascendante |
 | S5 | Merge conflict mal géré | Algorithme de merge incorrect | Historique non fiable | Moyenne | **Élevé** | Tests dédiés, audit log, revue des conflits |
 | S6 | Modif non tracée | Action admin/API non journalisée | Absence de traçabilité | Moyenne | **Moyen** | Journal d’audit immuable |
@@ -73,14 +73,18 @@ Approche utilisée :
 ## 5. Mesures prioritaires (plan d’action)
 
 ### P0 — Obligatoire avant déploiement terrain
-- ✅ **RBAC strict** (rôles + périmètres)
-- ✅ **Chiffrement local** des données offline (mobile/tablette)
-- ✅ **HTTPS partout** + tokens courts
-- ✅ **Sync idempotente** (`batch_id`, `operation_id`)
-- ✅ **Versionnage des enregistrements** + détection de conflits
-- ✅ **Journal d’audit** (traçabilité des modifications)
-- ✅ **Validation stricte des payloads** (schémas)
-- ✅ **Sauvegardes + restauration testée**
+Toutes les mesures P0 sont **exigées** avant un pilote terrain. La colonne « État » indique ce que le code fournit au 15/10/2026.
+
+| Exigence | État | Constat |
+|---|---|---|
+| **RBAC strict** (rôles + périmètres) | 🟡 Partiel | Rôles `rg`, `lumiere`, `son`, `plateau` et accès par projet et module vérifiés par l'API. Pas de périmètre par théâtre : le lieu est un simple champ du projet. |
+| **Chiffrement local** des données offline | 🔴 Non implémenté | Données locales en clair (SQLite mobile, `localStorage` Web). PouchDB ne chiffre pas nativement. |
+| **HTTPS partout** + tokens courts | 🟡 Partiel | TLS 1.3 et HSTS via Caddy en production. JWT valable 24 h, ce qui n'est pas une durée courte. Verrouillage du compte 15 min après des échecs répétés. |
+| **Sync idempotente** | 🔴 Non implémenté | Prévue par la réplication PouchDB (révisions et points de contrôle) ; voir [Migration PouchDB / CouchDB](https://github.com/StageOps-EIP/StageOps/wiki/Migration-PouchDB-CouchDB). |
+| **Versionnage des enregistrements** + détection de conflits | 🟡 Partiel | Côté serveur, CouchDB refuse une mise à jour sans la révision courante (`_rev`, erreur 409). Conflits entre appareils hors ligne non traités tant que la réplication n'existe pas. |
+| **Journal d’audit** | 🟡 Partiel | Journal CouchDB sur les changements de rôle et de modules, le matériel, les incidents et les projets. Dans le service d'authentification, un échec d'écriture du journal est ignoré. |
+| **Validation stricte des payloads** | 🟡 Partiel | Valeurs de statut, de gravité et de type validées par les services Go. Pas encore de validation des documents répliqués. |
+| **Sauvegardes + restauration testée** | 🟡 Partiel | Scripts `backup.sh` et `restore.sh` dans le dépôt backend. Archive non chiffrée par défaut ; exécution planifiée et rétention à configurer selon la procédure VPS ; aucun test de restauration documenté à ce jour. |
 
 ### P1 — Fortement recommandé
 - 🔶 Politique d’exports (permissions + logs + watermark)

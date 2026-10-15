@@ -23,6 +23,7 @@ Le wiki regroupe :
 
 ## Navigation
 - [Architecture Web et règles de contribution](https://github.com/StageOps-EIP/StageOps/wiki/Architecture-Web)
+- [Migration PouchDB / CouchDB — état réel et plan](https://github.com/StageOps-EIP/StageOps/wiki/Migration-PouchDB-CouchDB)
 - [Feature Web - Gestion cohérente des incidents](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Gestion-coh%C3%A9rente-des-incidents)
 - [Feature Web - Export CSV opérationnel](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Export-CSV-operationnel)
 - [Méthodologie de travail](https://github.com/StageOps-EIP/StageOps/blob/main/METHODOLOGIE_PROJET.md)
@@ -41,19 +42,20 @@ Le wiki regroupe :
 
 ## Décision finale (synthèse)
 ### Stack recommandée (à ce stade)
-- **Backend API** : **Go Fiber** (meilleur compromis perf / latence / RAM)
+- **Backend API** : **Go Fiber** (meilleur compromis latence / RAM à charge égale)
 - **3D Web (si nécessaire)** : **Three.js + React Three Fiber**
+- **Données** : **CouchDB** (serveur) + **PouchDB** (local Web et Mobile) — réplication en cours de mise en place, voir [Migration PouchDB / CouchDB](https://github.com/StageOps-EIP/StageOps/wiki/Migration-PouchDB-CouchDB)
 - **Architecture produit** : **Offline-first**, sync par **deltas**, sécurité renforcée (RBAC + chiffrement local + traçabilité)
 
 ---
 
 ## Statut des contributions
 - ✅ M1 (Frontend 3D) : benchmark reçu et consolidé
-- ⏳ M2 (Mobile Runtime/UX) : en attente d’intégration
-- ⏳ M3 (Sync/DB Offline-first) : en attente d’intégration
+- ⏳ M2 (Mobile Runtime/UX) : estimations rédigées, mesures sur appareils à réaliser
+- ⏳ M3 (Sync/DB Offline-first) : protocole de validation PouchDB/CouchDB rédigé, mesures à réaliser
 - ✅ M4 (Backend & débit) : benchmark reçu et consolidé
 - ✅ M5 (Audit fonctionnel) : audit reçu et consolidé
-- ✅ M6 (Sécurité / GreenIT / Consolidation) : finalisé
+- ✅ M6 (Sécurité / GreenIT / Consolidation) : rédigé ; état d'implémentation des mesures P0 suivi dans l'audit sécurité
 
 ---
 

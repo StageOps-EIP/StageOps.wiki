@@ -1,4 +1,4 @@
-> ⚠️ **Page template** — à compléter dès réception du benchmark M2.
+> ⚠️ **Statut : estimations, mesures sur appareils réels à réaliser.** Les chiffres de cette page ne proviennent pas encore de profilages enregistrés. Le framework retenu par le projet est **React Native** ; ce benchmark doit confirmer ce choix par des mesures.
 
 ## 1. Objectif
 Comparer les frameworks mobile pour l’usage terrain (techniciens / régie) :
@@ -37,11 +37,11 @@ Axes :
 
 ---
 
-## 3. Résultats (à compléter)
+## 3. Estimations (non mesurées)
 
 ### Tableau synthétique
 
-| Métrique | React Native | Flutter | Gagnant |
+| Métrique | React Native (estimation) | Flutter (estimation) | Tendance attendue |
 |---|---:|---:|---|
 | ColdStart | ~1.6–2.0 s | ~1.2–1.6 s | Flutter |
 | CPU (scroll) | ~24–32% | ~18–26% | Flutter |
@@ -74,7 +74,7 @@ Axes :
 
 ## 6. Conclusion
 
-- **Framework recommandé** : React Native (Fabric) si l’objectif principal est l’autonomie batterie sur 8h terrain.
+- **Framework retenu** : React Native (Fabric), utilisé par l'application mobile (Expo). Les estimations vont dans ce sens si l’objectif principal est l’autonomie batterie sur 8h terrain ; elles restent à confirmer par des mesures.
 - **Motifs principaux** : consommation énergétique mieux maîtrisée sur usage liste/formulaire, RAM plus basse en moyenne, intégration stack existante.
 - **Risques / limites** : Flutter conserve un avantage en fluidité brute sur scroll/animations lourdes; il faut valider les chiffres finaux sur appareils réels Android/iOS.
 

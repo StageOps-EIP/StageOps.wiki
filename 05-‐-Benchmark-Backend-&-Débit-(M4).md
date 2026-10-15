@@ -20,11 +20,18 @@ Axes :
 - **Durée** : ~12 minutes par service
 - **Objectif** : comparer débit et stabilité dans un scénario multi-théâtres
 
+### Limite du protocole
+Tous les frameworks ont absorbé une charge quasi identique (environ 1 150 à 1 180 RPS). Le générateur de charge imposait donc le débit : le test compare la **latence**, la **RAM** et la **fiabilité** à charge égale, mais ne mesure pas la capacité maximale de chaque framework. Les écarts de RPS du tableau (moins de 3 %) ne permettent pas de classer les frameworks sur le débit.
+
+Pour mesurer une capacité maximale, relancer k6 avec l'exécuteur `ramping-arrival-rate` en augmentant la charge jusqu'à ce que la P95 dépasse un seuil fixé à l'avance ou que des erreurs apparaissent.
+
 ---
 
 ## 3. Résultats (test principal)
 
 ### Classement global
+Le classement repose sur la latence, la RAM et la fiabilité ; le RPS est donné pour information (voir la limite du protocole).
+
 | Rang | Framework | RPS | Latence Moy. | P95 | RAM | Score |
 |------|-----------|-----|--------------|-----|-----|-------|
 | 🥇 | **Go Fiber** | **1,173.52** | **0.28 ms** | **0.52 ms** | 204.77 MB | ⭐⭐⭐⭐⭐ |
@@ -40,9 +47,9 @@ Axes :
 
 ### 🥇 Go Fiber — Gagnant global
 **Points forts**
-- meilleur débit global
-- latence très faible
-- consommation mémoire optimisée
+- meilleur compromis latence / mémoire à charge égale
+- latence très faible (P95 la plus basse, à égalité avec Axum)
+- consommation mémoire la plus faible du benchmark
 - 0% d’échecs
 
 **Lecture architecture**
@@ -88,7 +95,7 @@ Axes :
 
 ### Node.js Express — Standard mais plus coûteux
 **Observations**
-- RPS élevé mais latence moins bonne (P95 plus lente)
+- RPS équivalent aux autres, mais latence moins bonne (P95 plus lente)
 - RAM la plus élevée du benchmark
 - moins prévisible sous charge
 
@@ -102,7 +109,7 @@ Axes :
 ✅ **Go Fiber**
 
 ### Pourquoi
-- meilleur équilibre débit / latence / RAM
+- meilleur équilibre latence / RAM à charge égale
 - 0% d’échecs
 - cohérent avec une stratégie de scalabilité multi-théâtres
 - cohérent avec la démarche GreenIT (moins de ressources)
@@ -127,7 +134,7 @@ Axes :
 ## 7. Points notables issus des graphes
 - **Taux d’échec = 0%** sur tous les services testés
 - **Latence** : Go/Rust dominent en moyenne et P95
-- **Débit** : tous les frameworks sont exploitables, mais Go/Rust/Fastify offrent un meilleur équilibre
+- **Débit** : tous les frameworks ont tenu la même charge ; le test ne les départage pas sur la capacité maximale
 - **Fiabilité** : aucune erreur critique relevée sur les runs fournis
 
 ---
