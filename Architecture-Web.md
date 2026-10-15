@@ -48,6 +48,9 @@ Lire ARCHITECTURE.md et AGENTS.md dans le dépôt Web. Une règle métier va dan
 
 ## Liens
 
+- [PR Web #2 — en revue, commit 5346a46](https://github.com/StageOps-EIP/StageOps-web-app/pull/2)
+- [CI GitHub réussie](https://github.com/StageOps-EIP/StageOps-web-app/actions/runs/38672492470)
+- [Vue Architecture Web du Project](https://github.com/orgs/StageOps-EIP/projects/2/views/6)
 - [Architecture détaillée et dette](https://github.com/StageOps-EIP/StageOps-web-app/blob/refactor/web-architecture/ARCHITECTURE.md)
 - [ADR-001](https://github.com/StageOps-EIP/StageOps-web-app/blob/refactor/web-architecture/docs/adr/001-web-architecture.md)
 - [#22 — Workspace](https://github.com/StageOps-EIP/StageOps/issues/22)
