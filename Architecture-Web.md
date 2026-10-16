@@ -48,6 +48,7 @@ Lire ARCHITECTURE.md et AGENTS.md dans le dépôt Web. Une règle métier va dan
 
 ## Liens
 
+- [Corrections de review du rendu 3D — Auto, PNG et portée des spots](https://github.com/StageOps-EIP/StageOps/wiki/Corrections-rendu-3D)
 - [PR Web #2 — fusionnée avec autorisation d’Illan, merge e1208e2](https://github.com/StageOps-EIP/StageOps-web-app/pull/2)
 - [CI GitHub réussie](https://github.com/StageOps-EIP/StageOps-web-app/actions/runs/38672492470)
 - [Vue Architecture Web du Project](https://github.com/orgs/StageOps-EIP/projects/2/views/6)
