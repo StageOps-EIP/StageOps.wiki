@@ -129,6 +129,8 @@ La réplication PouchDB ↔ CouchDB retenue par le projet fournit ces mécanisme
 ### 5.1 KPI Front
 Mesure actuelle du build Web ([Architecture Web](https://github.com/StageOps-EIP/StageOps/wiki/Architecture-Web)) : entrée JS de 292 Ko et chunk 3D chargé à la demande de 986 Ko (minifiés, non gzippés). Ces chiffres ne sont pas comparables aux ~168 kB gzippés du benchmark M1, mesurés sur une scène de test minimale.
 
+Mise à jour du 16/10/2026 avec la refonte du rendu ([Rendu 3D](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Rendu-3D), PR #5, en revue) : chunk 3D ramené à 939 Ko, post-traitement (68 Ko) et reflets HD (54 Ko) chargés seulement s’ils sont activés. Surtout, la 3D ne calcule **plus aucune image à l’arrêt** (rendu à la demande, contre ~60 images/s en continu auparavant) et le niveau **Éco** (sans ombres ni effets, 4 lumières temps réel) vise les postes modestes. Sur la scène de test lourde : 2 744 → ~200 appels de dessin par image. Indicateur à suivre : images calculées par seconde à l’arrêt (objectif 0).
+
 - Budget JS (kB gzippés) par écran
 - TTI (4G simulée)
 - FCP

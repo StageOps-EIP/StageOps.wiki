@@ -1,6 +1,6 @@
 # Architecture Web StageOps
 
-Révision du 15 octobre 2026. Périmètre : frontend Web uniquement.
+Révision du 16 octobre 2026. Périmètre : frontend Web uniquement.
 
 ## Pourquoi
 
@@ -14,6 +14,10 @@ Les transitions incidents/matériel étaient couplées à React et à localStora
 - Composition app : sélection des adaptateurs et chargement lazy des pages.
 - Présentation : provider React basé sur useSyncExternalStore ; aucune dépendance au stockage concret.
 - CI et contrôle des imports/cycles ; Node 24 commun au poste, à Docker Web et à GitHub Actions.
+
+## Scène 3D (16 octobre)
+
+La scène 3D suit désormais le même découpage ([Architecture de la scène 3D](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Architecture-de-la-scene-3D), PR #3 fusionnée) : `domain/scene*.ts` et `domain/timeline.ts` purs, `application/scene-store.ts`, `infrastructure/scene/`, route lazy `app/scene-workspace.tsx` qui partage un store entre `/stage` et `/editor`. La conduite ([Conduite 3D](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Conduite-3D), PR #4) et le nouveau rendu ([Rendu 3D](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Rendu-3D), PR #5) s’appuient dessus sans modifier les couches du workspace.
 
 ## Fonctionnement
 
@@ -40,7 +44,7 @@ Parcours navigateur vérifiés sur le build local :
 
 ## Limites
 
-Le workspace est stocké en `localStorage` ; l’adaptateur PouchDB prévu par l’ADR-0001 reste à écrire derrière le même contrat de repository ([Migration PouchDB / CouchDB](https://github.com/StageOps-EIP/StageOps/wiki/Migration-PouchDB-CouchDB)). Le conducteur et l’équipe lisent encore des fixtures historiques. L’auth, le thème, les préférences et l’éditeur conservent leurs adaptateurs. La synchronisation multi-utilisateur, l’arbitrage inter-onglets, la provenance des causes À vérifier et les tests de parcours navigateur en CI ne sont pas livrés par ce lot.
+Le workspace est stocké en `localStorage` ; l’adaptateur PouchDB prévu par l’ADR-0001 reste à écrire derrière le même contrat de repository ([Migration PouchDB / CouchDB](https://github.com/StageOps-EIP/StageOps/wiki/Migration-PouchDB-CouchDB)). Le conducteur et l’équipe lisent encore des fixtures historiques. L’auth, le thème et les préférences conservent leurs adaptateurs ; l’éditeur 3D a été migré (#26). La scène 3D reste locale, unique et non rattachée à un projet. La synchronisation multi-utilisateur, l’arbitrage inter-onglets, la provenance des causes À vérifier et les tests de parcours navigateur en CI ne sont pas livrés par ce lot.
 
 ## Contribuer
 
@@ -58,4 +62,7 @@ Lire ARCHITECTURE.md et AGENTS.md dans le dépôt Web. Une règle métier va dan
 - [#23 — Routes](https://github.com/StageOps-EIP/StageOps/issues/23)
 - [#24 — CI et documentation](https://github.com/StageOps-EIP/StageOps/issues/24)
 - [#25 — Suite conducteur/équipe](https://github.com/StageOps-EIP/StageOps/issues/25)
+- [#26 — Scène 3D](https://github.com/StageOps-EIP/StageOps/issues/26) · [PR Web #3](https://github.com/StageOps-EIP/StageOps-web-app/pull/3) · [ADR-002](https://github.com/StageOps-EIP/StageOps-web-app/blob/main/docs/adr/002-scene-3d-architecture.md)
+- [#27 — Conduite 3D](https://github.com/StageOps-EIP/StageOps/issues/27) · [PR Web #4](https://github.com/StageOps-EIP/StageOps-web-app/pull/4)
+- [#34 — Rendu 3D](https://github.com/StageOps-EIP/StageOps/issues/34) · [PR Web #5](https://github.com/StageOps-EIP/StageOps-web-app/pull/5) · [ADR-003](https://github.com/StageOps-EIP/StageOps-web-app/blob/refactor/34-rendu-3d/docs/adr/003-rendu-3d.md)
 
