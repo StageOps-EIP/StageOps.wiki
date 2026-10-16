@@ -11,7 +11,7 @@ Trois régressions relevées sur la PR Web #5 : dégradation Auto malgré 60 FPS
 - Les spots simulés comparent le trajet oblique vers le sol à leur portée. La convention existante distance zéro → 30 m est conservée.
 
 ## Validation
-73 tests passent, dont 8 nouveaux cas ciblés : 60 FPS soutenus, inactivité/reprise, baisse/récupération, courte baisse, PNG avec/sans compositeur, portée verticale/oblique. Architecture, lint, types et build passent.
+La suite compte 74 tests, dont 9 nouveaux cas ciblés : 60 FPS soutenus, inactivité/reprise, interruption sans image intermédiaire, baisse/récupération, courte baisse, PNG avec/sans compositeur, portée verticale/oblique. La CI de la PR contrôle architecture, lint, types et build.
 Dans le navigateur : éditeur, sélection Standard et clic Export PNG avec bloom/vignette, aucune erreur console observée. La comparaison visuelle des fichiers PNG et les mesures sur PC physiques restent à valider par Hugo.
 
 ## Revue et démonstration
