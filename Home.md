@@ -24,6 +24,7 @@ Le wiki regroupe :
 ## Navigation
 - [Architecture Web et règles de contribution](https://github.com/StageOps-EIP/StageOps/wiki/Architecture-Web)
 - [Migration PouchDB / CouchDB — état réel et plan](https://github.com/StageOps-EIP/StageOps/wiki/Migration-PouchDB-CouchDB)
+- [Feature Web - Refonte Rideau](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Refonte-Rideau)
 - [Feature Web - Gestion cohérente des incidents](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Gestion-coh%C3%A9rente-des-incidents)
 - [Feature Web - Export CSV opérationnel](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Export-CSV-operationnel)
 - [Feature Web - Architecture de la scène 3D](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Architecture-de-la-scene-3D)
