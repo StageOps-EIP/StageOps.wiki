@@ -1,6 +1,6 @@
 # Feature — Web — Rendu 3D : performances, réalisme et qualité adaptative
 
-16 octobre 2026. Statut : **In review** ([PR Web #5](https://github.com/StageOps-EIP/StageOps-web-app/pull/5), corrections de revue de Shundays06 intégrées via la [PR #6](https://github.com/StageOps-EIP/StageOps-web-app/pull/6), merge `84dad4b`). Mesures sur PC réels à faire avant Done.
+16 octobre 2026. Statut : **fusionnée sur `main`** le 2 novembre 2026 ([PR Web #5](https://github.com/StageOps-EIP/StageOps-web-app/pull/5), merge `0d70257`, CI verte ; corrections de revue de Shundays06 intégrées via la [PR #6](https://github.com/StageOps-EIP/StageOps-web-app/pull/6)). L’issue #34 reste ouverte : mesures sur PC réels à faire avant Done.
 
 ## Problème utilisateur
 
@@ -108,4 +108,5 @@ Boutons de vue et menu Affichage accessibles au clavier ; qualité Éco pour les
 
 - 16/10/2026 — Refonte demandée avant de poursuivre la conduite (« tout type de PC », performances et rendu).
 - 16/10/2026 — Mesures initiales : le coût dominant est le nombre de lumières par pixel → budget de lumières + simulation des autres.
+- 02/11/2026 — PR #5 recentrée sur `main` après la fusion de la #4, puis fusionnée.
 - 16/10/2026 — Revue de Shundays06 : trois régressions corrigées (#35, PR #6), relues, vérifiées et fusionnées par Hugo dans la branche de rendu.

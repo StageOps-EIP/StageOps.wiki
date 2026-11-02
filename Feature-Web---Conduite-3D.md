@@ -1,6 +1,6 @@
 # Feature — Web — Conduite 3D (prévisualisation)
 
-16 octobre 2026. Statut : **In review** ([PR Web #4](https://github.com/StageOps-EIP/StageOps-web-app/pull/4), CI verte, base `main`).
+16 octobre 2026. Statut : **fusionnée sur `main`** le 2 novembre 2026 ([PR Web #4](https://github.com/StageOps-EIP/StageOps-web-app/pull/4), approuvée par Shundays06, CI verte). Issues #28 à #31 fermées ; l’epic #27 reste ouverte pour #32 et #33.
 
 ## Problème utilisateur
 
@@ -88,4 +88,5 @@ Espace pour lecture/pause, boutons nommés (« Cue précédent », « Lecture »
 
 - 16/10/2026 — Recueil du besoin : conduite papier → moments clés, minute + numéro, coupe ou progressif, mannequins simples.
 - 16/10/2026 — Un cue décrit l’**état atteint** (et non le début du mouvement) : c’est ce qui rend naturelle la correction « en pause » à n’importe quel instant.
+- 02/11/2026 — PR #4 approuvée par Shundays06 le 21/10 puis fusionnée sur `main` (merge `02ccfd0`).
 - 16/10/2026 — Le rendu 3D a été refondu avant de poursuivre (voir [Rendu 3D](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Rendu-3D)).

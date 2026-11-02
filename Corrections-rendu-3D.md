@@ -1,6 +1,6 @@
 # Corrections de review du rendu 3D
 
-16 octobre 2026. Statut : **validé et fusionné par Hugo** dans `refactor/34-rendu-3d` (PR #6, merge `84dad4b`) ; reste à fusionner avec la PR #5.
+16 octobre 2026. Statut : **validé et fusionné par Hugo** dans `refactor/34-rendu-3d` (PR #6, merge `84dad4b`) ; livré sur `main` avec la PR #5 fusionnée le 2 novembre 2026 (issue #35 fermée).
 
 ## Origine et portée
 Trois régressions relevées sur la PR Web #5 : dégradation Auto malgré 60 FPS stables, capture PNG contournant les effets, spots simulés au-delà de leur portée. Correctifs Web uniquement, sans dépendance supplémentaire ni modification Backend/Mobile.

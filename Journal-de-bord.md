@@ -44,7 +44,7 @@ Trace chronologique du travail réalisé sur StageOps : ce qui a été fait, les
 
 ### Conduite 3D — #28 à #31
 - Mannequins et mobilier, modèle de conduite et calcul de l’état à chaque instant, lecture, modification en pause.
-- [PR Web #4](https://github.com/StageOps-EIP/StageOps-web-app/pull/4) — In review, CI verte.
+- [PR Web #4](https://github.com/StageOps-EIP/StageOps-web-app/pull/4) — approuvée par Shundays06 le 21/10, **fusionnée sur `main` le 02/11**.
 - Page : [Conduite 3D](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Conduite-3D).
 
 ### Refonte du rendu 3D — #34
@@ -52,7 +52,7 @@ Trace chronologique du travail réalisé sur StageOps : ce qui a été fait, les
 - Mesure avant : 2 744 appels de dessin par image et rendu permanent sur la scène de test lourde ; le nombre de lumières par pixel est le facteur dominant.
 - Rendu à la demande, budget de lumières et d’ombres, niveaux Auto/Éco/Standard/HD, plateau à l’italienne, faisceaux, vues caméra.
 - Après : 0 image à l’arrêt, ~200 appels de dessin par image, chunk 3D 939 Ko.
-- [PR Web #5](https://github.com/StageOps-EIP/StageOps-web-app/pull/5) — In review, CI verte. ADR-003 proposé.
+- [PR Web #5](https://github.com/StageOps-EIP/StageOps-web-app/pull/5) — **fusionnée sur `main` le 02/11** (CI verte). ADR-003 proposé.
 - Page : [Rendu 3D](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Rendu-3D).
 
 ### Revue et corrections — #35
@@ -66,3 +66,18 @@ Trace chronologique du travail réalisé sur StageOps : ce qui a été fait, les
 3. Ajouter les issues #26 à #35 au GitHub Project et mettre à jour leurs statuts.
 4. Suite de l’epic #27 : export de la conduite (#32), lien avec l’inventaire et les incidents (#33).
 5. Constats du 02/10 toujours ouverts : premier compte régisseur général, routes `/sync` du Mobile, incidents Web branchés sur l’API.
+
+---
+
+## 02/11/2026 — Fusion de la conduite et du rendu 3D (Hugo)
+
+**Fait**
+- [PR Web #4](https://github.com/StageOps-EIP/StageOps-web-app/pull/4) (conduite 3D) fusionnée sur `main` (`02ccfd0`) après approbation de Shundays06.
+- [PR Web #5](https://github.com/StageOps-EIP/StageOps-web-app/pull/5) (rendu 3D, avec les corrections de la PR #6) recentrée sur `main` puis fusionnée (`0d70257`) ; CI verte sur `main`.
+- Issues #26, #28, #29, #30, #31 et #35 fermées et passées en Done dans le Project ; l’epic #27 reste ouverte (#32, #33) et l’issue #34 reste en revue jusqu’aux mesures sur PC réels.
+- Pages mises à jour : [Conduite 3D](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Conduite-3D), [Rendu 3D](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Rendu-3D), [Corrections rendu 3D](https://github.com/StageOps-EIP/StageOps/wiki/Corrections-rendu-3D).
+
+**Suite**
+1. Mesurer le rendu sur un portable de bureau sans carte graphique et sur un PC fixe, puis passer #34 en Done.
+2. Export de la conduite (#32) et lien avec l’inventaire et les incidents (#33).
+3. Constats du 02/10 toujours ouverts : premier compte régisseur général, routes `/sync` du Mobile, incidents Web branchés sur l’API.
