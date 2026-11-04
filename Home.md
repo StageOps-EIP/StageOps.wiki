@@ -13,6 +13,8 @@ Le projet StageOps répond à un besoin terrain de gestion technique (inventaire
 Le wiki regroupe :
 - **Documentation des fonctionnalités livrées**
 - **Méthodologie et traçabilité du développement**
+- **Direction artistique (identité visuelle Rideau Rubis)**
+- **Infrastructure d'hébergement (benchmark VPS)**
 - **Audit fonctionnel (M5)**
 - **Benchmarks techniques (M1, M2, M3, M4)**
 - **Audit Sécurité (M6)**
@@ -24,6 +26,8 @@ Le wiki regroupe :
 ## Navigation
 - [Architecture Web et règles de contribution](https://github.com/StageOps-EIP/StageOps/wiki/Architecture-Web)
 - [Migration PouchDB / CouchDB — état réel et plan](https://github.com/StageOps-EIP/StageOps/wiki/Migration-PouchDB-CouchDB)
+- [Direction artistique — Rideau Rubis](https://github.com/StageOps-EIP/StageOps/wiki/Direction-artistique)
+- [Benchmark VPS OVHcloud — hébergement du backend](https://github.com/StageOps-EIP/StageOps/wiki/Benchmark-VPS-OVHcloud)
 - [Feature Web - Refonte Rideau](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Refonte-Rideau)
 - [Feature Web - Gestion cohérente des incidents](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Gestion-coh%C3%A9rente-des-incidents)
 - [Feature Web - Export CSV opérationnel](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Export-CSV-operationnel)
