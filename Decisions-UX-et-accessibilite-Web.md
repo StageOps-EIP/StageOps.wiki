@@ -26,7 +26,7 @@ Le suivi est réparti entre [#39 — hiérarchie et navigation](https://github.c
 
 - Validation technique de la branche de la PR #9 avec Node 24 : architecture, 75 tests, lint, typage et compilation réussis. Un test vérifie que l'incident critique actif apparaît avant les incidents moins urgents sans modifier la liste d'origine.
 - Inspection dans le navigateur sur ordinateur : ordre des urgences, état du parc, formulaires d'incident et de matériel, messages d'erreur, focus du premier champ à corriger et retour du focus après fermeture.
-- Règle produit : commandes principales et champs d'au moins 44 px de haut. Les états gardent un libellé. Les couples principaux de texte/fond calculés pour cette itération ont un contraste de 5,4:1 à 16,3:1. Ces mesures ne valent pas audit complet de conformité.
+- Règle produit : commandes principales et champs d'au moins 44 px de haut. Les modales rendent le focus au déclencheur, ou au contenu principal si une navigation a retiré ce déclencheur. Les états gardent un libellé. Les couples principaux de texte/fond calculés pour cette itération ont un contraste de 5,4:1 à 16,3:1. Ces mesures ne valent pas audit complet de conformité.
 - À faire avant de déclarer la refonte relue : inspection à 320 px, zoom 200 %, essai avec lecteur d'écran et tests de compréhension auprès de personnes extérieures, idéalement des professionnels du spectacle. Consigner les observations réelles dans #41 puis créer des tickets précis pour les difficultés constatées.
 
 La [référence WCAG 2.2 du W3C](https://www.w3.org/TR/WCAG22/) guide les contrôles d'accessibilité. La PR reste en brouillon tant que les vérifications visuelles et d'assistance ci-dessus ne sont pas achevées.
