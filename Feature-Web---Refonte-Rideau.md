@@ -1,5 +1,7 @@
 # Refonte Rideau de l'application Web
 
+La suite des choix d'interface et d'accessibilité est suivie dans [Décisions UX et accessibilité Web](https://github.com/StageOps-EIP/StageOps/wiki/Decisions-UX-et-accessibilite-Web).
+
 ## État
 
 Travail proposé dans [la PR Web #7](https://github.com/StageOps-EIP/StageOps-web-app/pull/7), lié à [l'issue StageOps #36](https://github.com/StageOps-EIP/StageOps/issues/36). La PR attend une relecture puis une fusion ; cette page décrit le contenu de la branche, pas une fonctionnalité déjà intégrée à `main`.

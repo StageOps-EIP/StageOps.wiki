@@ -29,6 +29,7 @@ Le wiki regroupe :
 - [Direction artistique — Rideau Rubis](https://github.com/StageOps-EIP/StageOps/wiki/Direction-artistique)
 - [Benchmark VPS OVHcloud — hébergement du backend](https://github.com/StageOps-EIP/StageOps/wiki/Benchmark-VPS-OVHcloud)
 - [Feature Web - Refonte Rideau](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Refonte-Rideau)
+- [Décisions UX et accessibilité Web — historique versionné](https://github.com/StageOps-EIP/StageOps/wiki/Decisions-UX-et-accessibilite-Web)
 - [Feature Web - Gestion cohérente des incidents](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Gestion-coh%C3%A9rente-des-incidents)
 - [Feature Web - Export CSV opérationnel](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Export-CSV-operationnel)
 - [Feature Web - Architecture de la scène 3D](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Architecture-de-la-scene-3D)

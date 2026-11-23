@@ -1,0 +1,32 @@
+# Décisions UX et accessibilité Web
+
+## État et périmètre
+
+Ces décisions concernent l'interface Web de régie. Elles sont proposées dans [la PR Web #9](https://github.com/StageOps-EIP/StageOps-web-app/pull/9), actuellement en brouillon et construite sur [la PR Web #8](https://github.com/StageOps-EIP/StageOps-web-app/pull/8). Elles ne sont pas encore intégrées à `main`. Le plateau 3D et les modèles métier ne sont pas modifiés.
+
+Le suivi est réparti entre [#39 — hiérarchie et navigation](https://github.com/StageOps-EIP/StageOps/issues/39), [#40 — accessibilité des contrôles](https://github.com/StageOps-EIP/StageOps/issues/40) et [#41 — tests auprès de personnes extérieures](https://github.com/StageOps-EIP/StageOps/issues/41). La dernière tâche reste ouverte tant que de vrais essais n'ont pas eu lieu.
+
+## Historique des choix
+
+| Version | Choix conservés ou proposés | Raison |
+| --- | --- | --- |
+| Rideau initial | Identité pourpre, or et ivoire ; interface claire ; DM Sans pour le travail, Fraunces pour le logo. | Garder l'identité de l'équipe et une surface de régie lisible. Voir [la direction artistique](https://github.com/StageOps-EIP/StageOps/wiki/Direction-artistique) et [la refonte Rideau](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Refonte-Rideau). |
+| Parcours liés, PR Web #8 | Scénario fictif nommé ; accès direct au signalement ; navigation entre un matériel et ses incidents. | Éviter de présenter les données d'exemple comme des données réelles et raccourcir le parcours de suivi. |
+| Hiérarchie UX 2, PR Web #9 | Incident actif prioritaire en tête, matériel à contrôler ensuite, programme d'exemple plus bas ; incidents en liste par défaut, triés par activité, gravité et récence. | Une personne en régie doit repérer quoi traiter avant de lire le programme. Le Kanban reste accessible pour suivre les statuts. |
+| Accessibilité UX 2, PR Web #9 | Quatre raccourcis mobiles avec pictogramme et nom ; tableau matériel allégé ; formulaires ordonnés et erreurs liées aux champs ; focus visible et restitué après fermeture. | Réduire la densité, rendre les actions prévisibles au clavier et compréhensibles sans code couleur seul. |
+
+## Règles de mise en page
+
+1. **Une priorité par écran.** La vue générale montre d'abord l'incident actif le plus grave. Les autres incidents actifs, l'état du parc, le programme et la fiche de production suivent dans cet ordre. Les matériels hors service précèdent ceux en réparation ou à vérifier.
+2. **Libellés orientés action.** « Ouvrir le suivi » et « Ouvrir le parc matériel » mènent aux écrans concernés. Les chiffres, états et dates sont accompagnés de mots compréhensibles.
+3. **Densité adaptée au support.** Le tableau matériel comporte six colonnes sur grand écran ; les cartes mobiles exposent les informations de décision et ouvrent le détail. Le code QR reste accessible sous le nom. La barre mobile garde quatre destinations fréquentes ; toutes les sections restent dans le menu.
+4. **Statut du scénario visible.** Le programme est fictif et les changements de matériel et d'incidents restent dans le navigateur. Les pages ne doivent pas laisser croire à une synchronisation ou à une production en direct.
+
+## Vérifications et limites
+
+- Validation technique de la branche de la PR #9 avec Node 24 : architecture, 75 tests, lint, typage et compilation réussis. Un test vérifie que l'incident critique actif apparaît avant les incidents moins urgents sans modifier la liste d'origine.
+- Inspection dans le navigateur sur ordinateur : ordre des urgences, état du parc, formulaires d'incident et de matériel, messages d'erreur, focus du premier champ à corriger et retour du focus après fermeture.
+- Règle produit : commandes principales et champs d'au moins 44 px de haut. Les états gardent un libellé. Les couples principaux de texte/fond calculés pour cette itération ont un contraste de 5,4:1 à 16,3:1. Ces mesures ne valent pas audit complet de conformité.
+- À faire avant de déclarer la refonte relue : inspection à 320 px, zoom 200 %, essai avec lecteur d'écran et tests de compréhension auprès de personnes extérieures, idéalement des professionnels du spectacle. Consigner les observations réelles dans #41 puis créer des tickets précis pour les difficultés constatées.
+
+La [référence WCAG 2.2 du W3C](https://www.w3.org/TR/WCAG22/) guide les contrôles d'accessibilité. La PR reste en brouillon tant que les vérifications visuelles et d'assistance ci-dessus ne sont pas achevées.
