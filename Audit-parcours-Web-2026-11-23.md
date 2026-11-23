@@ -37,6 +37,15 @@ Observer où la personne hésite, ce qu'elle croit être enregistré, le temps n
 
 Conserver les couleurs et la typographie Rideau. Prioriser les états métier et les actions : nom de la production active, incidents critiques, statut du matériel, puis détails de préparation. Les étiquettes « local » et « démonstration » doivent être compréhensibles sans connaître l'architecture technique. Les mêmes libellés et actions doivent se retrouver sur ordinateur et sur téléphone.
 
-## État de validation
+## État au moment de l'audit initial
 
 Inspection bureau et lecture du code effectuées ; aucune observation auprès d'un professionnel, aucune mesure mobile réelle et aucune correction produit livrée dans cet audit.
+
+## Avancement des corrections
+
+La [PR Web #8](https://github.com/StageOps-EIP/StageOps-web-app/pull/8) propose les améliorations suivantes. La validation du dépôt passe sous Node 24 et le contrôle GitHub est vert ; la revue de l'équipe et la fusion restent à faire.
+
+- [#38](https://github.com/StageOps-EIP/StageOps/issues/38), **en revue** : les incidents liés sont visibles depuis la fiche matériel, avec accès direct à leur suivi. Un nouveau signalement préremplit le matériel et montre les incidents déjà actifs. Le chemin inverse, depuis l'incident vers la fiche matériel, fonctionne aussi. Parcours vérifié dans le navigateur sur bureau et téléphone, sans créer de donnée de test.
+- [#37](https://github.com/StageOps-EIP/StageOps/issues/37), **en cours** : le programme préchargé est nommé scénario d'exemple ; les dates de février ne sont plus présentées comme des événements à venir, et les incidents urgents passent avant la fiche de production sur la vue générale. Le conducteur s'ouvre en liste sur téléphone. La sélection d'une production commune aux pages reste liée à [#25](https://github.com/StageOps-EIP/StageOps/issues/25).
+
+Les parcours n'ont toujours pas été observés auprès d'un professionnel extérieur à l'équipe.
