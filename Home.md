@@ -36,6 +36,7 @@ Le wiki regroupe :
 - [Feature Web - Rendu 3D : performances, réalisme et qualité adaptative](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Rendu-3D)
 - [Corrections de review du rendu 3D](https://github.com/StageOps-EIP/StageOps/wiki/Corrections-rendu-3D)
 - [Journal de bord](https://github.com/StageOps-EIP/StageOps/wiki/Journal-de-bord)
+- [Recherche utilisateurs et prospection métier](https://github.com/StageOps-EIP/StageOps/wiki/Recherche-utilisateurs-et-prospection)
 - [Méthodologie de travail](https://github.com/StageOps-EIP/StageOps/blob/main/METHODOLOGIE_PROJET.md)
 - [01 - Audit Fonctionnel (M5)](https://github.com/StageOps-EIP/StageOps/wiki/01-%E2%80%90-Audit-Fonctionnel-(M5))
 - [02 - Benchmark Frontend 3D (M1)](https://github.com/StageOps-EIP/StageOps/wiki/02-%E2%80%90-Benchmark-Frontend-3D-(M1))
