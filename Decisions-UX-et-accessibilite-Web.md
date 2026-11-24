@@ -17,16 +17,17 @@ Le suivi est réparti entre [#39 — hiérarchie et navigation](https://github.c
 
 ## Règles de mise en page
 
-1. **Une priorité par écran.** La vue générale montre d'abord l'incident actif le plus grave. Les autres incidents actifs, l'état du parc, le programme et la fiche de production suivent dans cet ordre. Les matériels hors service précèdent ceux en réparation ou à vérifier.
+1. **Une priorité par écran.** La vue générale montre d'abord l'incident actif le plus grave. Les autres incidents actifs, l'état du parc, la note sur le scénario fictif, le programme et la fiche de production suivent dans cet ordre. Le badge « Démo » reste visible en haut de l'écran mobile. Les matériels hors service précèdent ceux en réparation ou à vérifier.
 2. **Libellés orientés action.** « Ouvrir le suivi » et « Ouvrir le parc matériel » mènent aux écrans concernés. Les chiffres, états et dates sont accompagnés de mots compréhensibles.
-3. **Densité adaptée au support.** Le tableau matériel comporte six colonnes sur grand écran ; les cartes mobiles exposent les informations de décision et ouvrent le détail. Le code QR reste accessible sous le nom. La barre mobile garde quatre destinations fréquentes ; toutes les sections restent dans le menu.
+3. **Densité adaptée au support.** Le tableau matériel comporte six colonnes sur grand écran ; les cartes mobiles montrent le nom entier, le lieu, l'état et le code QR sans tronquer le statut. Les lignes d'incident donnent toute la largeur au titre, puis placent les statuts en dessous. L'action principale précède les vues et l'export sur téléphone. La barre mobile garde quatre destinations fréquentes ; toutes les sections restent dans le menu.
 4. **Statut du scénario visible.** Le programme est fictif et les changements de matériel et d'incidents restent dans le navigateur. Les pages ne doivent pas laisser croire à une synchronisation ou à une production en direct.
 
 ## Vérifications et limites
 
 - Validation technique de la branche de la PR #9 avec Node 24 : architecture, 75 tests, lint, typage et compilation réussis. Un test vérifie que l'incident critique actif apparaît avant les incidents moins urgents sans modifier la liste d'origine.
 - Inspection dans le navigateur sur ordinateur : ordre des urgences, état du parc, formulaires d'incident et de matériel, messages d'erreur, focus du premier champ à corriger et retour du focus après fermeture.
+- Inspection des pages accueil, incidents et matériel à 320 px et 427 px : pas de défilement horizontal de la page ; contrôle visuel des cartes, filtres, actions et modales. Le parcours fiche matériel → incident déjà lié ouvre le bon suivi à 320 px.
 - Règle produit : commandes principales et champs d'au moins 44 px de haut. Les modales rendent le focus au déclencheur, ou au contenu principal si une navigation a retiré ce déclencheur. Les états gardent un libellé. Les couples principaux de texte/fond calculés pour cette itération ont un contraste de 5,4:1 à 16,3:1. Ces mesures ne valent pas audit complet de conformité.
-- À faire avant de déclarer la refonte relue : inspection à 320 px, zoom 200 %, essai avec lecteur d'écran et tests de compréhension auprès de personnes extérieures, idéalement des professionnels du spectacle. Consigner les observations réelles dans #41 puis créer des tickets précis pour les difficultés constatées.
+- À faire avant de déclarer la refonte relue : essai avec un véritable zoom navigateur à 200 %, essai avec lecteur d'écran et tests de compréhension auprès de personnes extérieures, idéalement des professionnels du spectacle. Le contrôle à 320 px vérifie le reflow à une largeur CSS étroite, mais ne remplace pas l'essai de zoom lui-même. Consigner les observations réelles dans #41 puis créer des tickets précis pour les difficultés constatées.
 
 La [référence WCAG 2.2 du W3C](https://www.w3.org/TR/WCAG22/) guide les contrôles d'accessibilité. La PR reste en brouillon tant que les vérifications visuelles et d'assistance ci-dessus ne sont pas achevées.
