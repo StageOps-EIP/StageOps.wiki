@@ -2,7 +2,7 @@
 
 ## État et périmètre
 
-Ces décisions concernent l'interface Web de régie. Elles sont proposées dans [la PR Web #9](https://github.com/StageOps-EIP/StageOps-web-app/pull/9), actuellement en brouillon et construite sur [la PR Web #8](https://github.com/StageOps-EIP/StageOps-web-app/pull/8). Elles ne sont pas encore intégrées à `main`. Le plateau 3D et les modèles métier ne sont pas modifiés.
+Ces décisions concernent l'interface Web de régie. Elles sont proposées dans [la PR Web #9](https://github.com/StageOps-EIP/StageOps-web-app/pull/9), ouverte en relecture et construite sur [la PR Web #8](https://github.com/StageOps-EIP/StageOps-web-app/pull/8). Mathieu a été sollicité pour relire le parcours et les vérifications restantes. Ces changements ne sont pas encore intégrés à `main`. Le plateau 3D et les modèles métier ne sont pas modifiés.
 
 Le suivi est réparti entre [#39 — hiérarchie et navigation](https://github.com/StageOps-EIP/StageOps/issues/39), [#40 — accessibilité des contrôles](https://github.com/StageOps-EIP/StageOps/issues/40) et [#41 — tests auprès de personnes extérieures](https://github.com/StageOps-EIP/StageOps/issues/41). La dernière tâche reste ouverte tant que de vrais essais n'ont pas eu lieu.
 
@@ -33,4 +33,4 @@ Le suivi est réparti entre [#39 — hiérarchie et navigation](https://github.c
 - Règle produit : commandes principales et champs d'au moins 44 px de haut ; bordures des contrôles à 3,03:1 sur leur fond clair. Les modales rendent le focus au déclencheur, ou au contenu principal si une navigation a retiré ce déclencheur. Les états gardent un libellé. La matrice des principaux couples texte/fond calculés va de 4,51:1 à 16,32:1. Ces mesures ne valent pas audit complet de conformité.
 - À faire avant de déclarer la refonte relue : essai avec un véritable zoom navigateur à 200 %, essai avec lecteur d'écran et tests de compréhension auprès de personnes extérieures, idéalement des professionnels du spectacle. Le contrôle à 320 px vérifie le reflow à une largeur CSS étroite, mais ne remplace pas l'essai de zoom lui-même. Consigner les observations réelles dans #41 puis créer des tickets précis pour les difficultés constatées.
 
-La [référence WCAG 2.2 du W3C](https://www.w3.org/TR/WCAG22/) guide les contrôles d'accessibilité. La PR reste en brouillon tant que les vérifications visuelles et d'assistance ci-dessus ne sont pas achevées.
+La [référence WCAG 2.2 du W3C](https://www.w3.org/TR/WCAG22/) guide les contrôles d'accessibilité. La PR est en relecture ; les essais au zoom réel et au lecteur d'écran restent explicitement demandés avant fusion. Les tickets #39 et #40 restent ouverts et au statut « In review » jusqu'à l'intégration et la validation ; #41 reste « Ready » pour les tests externes.
