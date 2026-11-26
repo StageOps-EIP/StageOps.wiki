@@ -31,6 +31,22 @@ Un contact identifié, une invitation envoyée et un bêta-testeur actif sont tr
 
 Les trois invitations ont ciblé des métiers complémentaires : régie générale intermittente, régie de festival et responsabilité technique d'un théâtre municipal. Il n'y a encore ni validation externe ni partenariat à annoncer.
 
+## Suivi — 26 novembre 2026
+
+| Indicateur | Valeur vérifiée |
+| --- | ---: |
+| Invitations LinkedIn personnalisées envoyées, toujours en attente | 3 |
+| Messages directs personnalisés envoyés à des contacts du réseau | 2 |
+| Profils métiers supplémentaires repérés, non contactés | 22 |
+| Réponses documentées | 0 |
+| Entretiens réalisés | 0 |
+| Tests utilisateurs réalisés | 0 |
+| Bêta-testeurs actifs issus de cette démarche | 0 |
+
+Les deux messages directs ciblent une personne ayant travaillé comme technicien audiovisuel du spectacle et une personne organisant actuellement des événements. Ils présentent StageOps comme un projet gratuit, demandent un échange de 15 minutes sur les pratiques de terrain et proposent, si besoin, une mise en relation avec la régie. Les profils et messages exacts sont conservés dans le suivi privé. Les invitations personnalisées gratuites supplémentaires et les messages directs hors réseau nécessitent actuellement Premium sur le compte utilisé ; ne pas comptabiliser une recherche de profil comme un contact établi.
+
+Le vivier supplémentaire couvre direction technique de salle ou d'opéra, régie générale, parc instrumental, plateau, son, lumière et événementiel. Quatre profils repérés sont dans la région niçoise, ce qui peut faciliter un échange ou un test sur place. Cette liste constitue une base de qualification, pas une validation de leur disponibilité ni de leur intérêt.
+
 ## Méthode commune à l'équipe
 
 Chaque membre contribue à la recherche de contacts, mène au moins un échange métier, participe à un test et consigne les observations. Le suivi privé évite les doublons et contient, pour chaque contact, la personne qui le suit, le canal, la date, l'état, la réponse et la prochaine action.
