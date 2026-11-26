@@ -1,0 +1,170 @@
+# npm run validate — branche docs/41-protocole-test-ux, commit 7f399f5, 2026-11-26T16:44:08+08:00, Node v24.22.3
+
+> stageops-web@0.0.0 validate
+> npm run check:architecture && npm test && npm run lint && npm run typecheck && npm run build
+
+
+> stageops-web@0.0.0 check:architecture
+> node scripts/check-architecture.mjs
+
+Architecture: frontières et cycles vérifiés.
+
+> stageops-web@0.0.0 test
+> node --test tests/*.test.ts tests/*.test.mjs
+
+✔ the source graph respects architecture boundaries (385.070093ms)
+✔ the guard rejects forbidden imports (0.274404ms)
+✔ cycles are detected including indirect dependencies (0.216805ms)
+▶ CSV export
+  ✔ serializes French-compatible CSV with a UTF-8 BOM and escaped cells (7.178097ms)
+  ✔ exports the requested inventory columns (2.506814ms)
+  ✔ links incidents to equipment and neutralizes spreadsheet formulas (1.316783ms)
+  ✔ builds a dated, filesystem-safe filename (2.030558ms)
+✔ CSV export (24.220276ms)
+✔ only the brightest eligible lights cast shadows, within the budget (3.475936ms)
+✔ eco is the lightest preset and levels map to physical units (0.800673ms)
+✔ Auto stays HD after sustained 60 FPS instead of falling back after repeated inclines (3.535101ms)
+✔ demand-render idle periods never count as slow performance (0.472794ms)
+✔ Auto drops resolution only after sustained slowness in Eco and can recover (3.690906ms)
+✔ short FPS dips do not lower quality (1.2925ms)
+✔ ending an interaction clears a pending slow window before the next demand frame (0.587518ms)
+✔ PNG capture reads the composed image without overwriting it with raw rendering (0.707404ms)
+✔ PNG capture falls back to direct rendering when effects are off (0.501139ms)
+✔ simulated spot only reaches the floor within its configured range (3.539622ms)
+✔ simulated spot rejects upward beams and accounts for oblique path length (0.705605ms)
+✔ round-trip preserves the scene (16.309914ms)
+✔ the legacy editor state is migrated and its key removed after a successful save (6.857411ms)
+✔ a legacy save without display preferences gets the defaults (0.888998ms)
+✔ corrupt data is reported and never overwritten (3.710403ms)
+✔ unavailable storage and quota errors are recoverable (0.820983ms)
+✔ people keep their posture and an unknown posture is rejected (2.275608ms)
+✔ the cue sheet round-trips and broken references are rejected (5.287227ms)
+✔ display preferences from before the render rework are migrated (1.982552ms)
+✔ commands publish a stable snapshot and persist only scene changes (24.84464ms)
+✔ a gizmo drag is one undo step through the store (15.799137ms)
+✔ failed saves keep changes in memory and expose a warning (1.342048ms)
+✔ an invalid stored scene is never overwritten (0.786748ms)
+✔ in Conduite mode an edit pauses playback and is recorded at the playhead (3.242739ms)
+✔ playback stops at the end and cue navigation jumps between cues (1.938167ms)
+✔ playback ticks do not publish a new scene snapshot (0.689358ms)
+✔ commands work when extracted from the store, as React components use them (1.346961ms)
+✔ each change outside a gesture is one undo step and redo restores the undone change (21.669062ms)
+✔ a gesture records a single undo step whatever the number of updates (1.020678ms)
+✔ a new gesture starts a new step even if the previous one was not closed (0.563797ms)
+✔ no-op updates, unknown ids and empty stacks leave the state untouched (0.587044ms)
+✔ a new change after undo discards the redo stack (0.427439ms)
+✔ history is capped (0.653805ms)
+✔ selection follows the content: deletion and undo never keep a missing item selected (0.680894ms)
+✔ selection, tool mode and display preferences are not undoable (0.325668ms)
+✔ duplication copies deeply, offsets the copy and selects it (8.241729ms)
+✔ applying a material to every surface is a single undo step (0.924129ms)
+✔ lights can be added, edited and removed immutably (1.407641ms)
+✔ people and furniture stand on the floor with simple untextured defaults (1.622039ms)
+✔ before the first cue the base set-up is shown (13.31984ms)
+✔ a cut keeps the previous state and jumps at the cue time (0.960105ms)
+✔ a smooth move without duration spans the time since the previous cue (1.100401ms)
+✔ a smooth change with a duration happens just before the cue is reached (0.701522ms)
+✔ a duration longer than the gap starts at the previous cue (1.208117ms)
+✔ an entrance is visible during its move; lights fade in intensity and colour (0.923004ms)
+✔ keyframes follow cue times, not their order in the list (0.60374ms)
+✔ cue numbers are inserted between neighbours and times are formatted as mm:ss (1.834215ms)
+✔ editing at a time with no cue creates one and records only animated values (4.048669ms)
+✔ editing again at the same moment updates the cue; a drag is one undo step (1.344108ms)
+✔ lights default to a cut, and transitions can be changed or removed per cue (0.789106ms)
+✔ deleting a cue or an element removes its keyframes (0.873895ms)
+✔ moving a cue in time moves its changes (1.448426ms)
+✔ round-trip preserves dates and values (8.554106ms)
+✔ loads the legacy key and removes it only after successful persistence (1.689839ms)
+✔ corrupt data is reported and never overwritten (2.592819ms)
+✔ unavailable storage and quota errors are recoverable (1.147887ms)
+✔ invalid enums and duplicate identifiers are rejected (1.315371ms)
+✔ commands publish one coherent snapshot and persist through the injected port (5.80855ms)
+✔ failed saves retain changes in memory and expose an actionable warning (2.203836ms)
+✔ an invalid stored workspace never triggers persistence (0.598417ms)
+✔ one immutable transition updates incident and equipment (2.986305ms)
+✔ closing resolves the equipment and reopening flags it again (0.571134ms)
+✔ another active incident prevents release, a closed incident does not (0.654555ms)
+✔ HS and repair states survive incident creation and resolution (0.603225ms)
+✔ a resolved incident does not reset an independent check request (0.327806ms)
+✔ reassigning an active incident reconciles both pieces of equipment (0.48926ms)
+✔ duplicates and unknown incident updates leave state untouched (0.325535ms)
+ℹ tests 74
+ℹ suites 1
+ℹ pass 74
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1382.69564
+
+> stageops-web@0.0.0 lint
+> eslint .
+
+
+> stageops-web@0.0.0 typecheck
+> tsc -b && tsc -p tsconfig.tests.json
+
+
+> stageops-web@0.0.0 build
+> tsc -b && vite build
+
+vite v7.3.1 building client environment for production...
+transforming...
+✓ 2358 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                               0.75 kB │ gzip:   0.45 kB
+dist/assets/fraunces-vietnamese-wght-normal-CnvboYUG.woff2   11.57 kB
+dist/assets/dm-sans-latin-ext-wght-normal-BOFOeGcA.woff2     18.23 kB
+dist/assets/fraunces-latin-ext-wght-normal-Ca2vKHc0.woff2    33.58 kB
+dist/assets/fraunces-latin-wght-normal-ukD16Tqj.woff2        36.62 kB
+dist/assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2         36.93 kB
+dist/assets/index-BlC3taAi.css                               38.06 kB │ gzip:   8.44 kB
+dist/assets/chevron-down-DnlpmJ6Y.js                          0.13 kB │ gzip:   0.14 kB
+dist/assets/plus-CYmWay51.js                                  0.15 kB │ gzip:   0.15 kB
+dist/assets/search-BN2sYbh-.js                                0.17 kB │ gzip:   0.17 kB
+dist/assets/circle-check-DNU_ADUU.js                          0.17 kB │ gzip:   0.17 kB
+dist/assets/usePageTitle-BDEGBZdF.js                          0.18 kB │ gzip:   0.17 kB
+dist/assets/user-C0_ZDIYv.js                                  0.19 kB │ gzip:   0.18 kB
+dist/assets/lock-CBVYjLjd.js                                  0.20 kB │ gzip:   0.19 kB
+dist/assets/mail-BzKCqTYI.js                                  0.21 kB │ gzip:   0.20 kB
+dist/assets/map-pin-C7-zbG_Z.js                               0.26 kB │ gzip:   0.22 kB
+dist/assets/wrench-C76I6QL3.js                                0.26 kB │ gzip:   0.20 kB
+dist/assets/shield-DfreBPzO.js                                0.27 kB │ gzip:   0.22 kB
+dist/assets/box-BTkTPNHl.js                                   0.31 kB │ gzip:   0.23 kB
+dist/assets/phone-DqJGG4Xm.js                                 0.57 kB │ gzip:   0.35 kB
+dist/assets/design-tokens-B6YTdZNz.js                         0.59 kB │ gzip:   0.37 kB
+dist/assets/PageHeader-NmZ7fvaj.js                            0.60 kB │ gzip:   0.33 kB
+dist/assets/eye-7LrelKTP.js                                   0.64 kB │ gzip:   0.34 kB
+dist/assets/useFocusTrap-BfpywPV0.js                          0.70 kB │ gzip:   0.40 kB
+dist/assets/Card-pIORmWgC.js                                  0.76 kB │ gzip:   0.42 kB
+dist/assets/Input-BcA2zpTy.js                                 0.91 kB │ gzip:   0.53 kB
+dist/assets/Button-BidcQUSa.js                                1.03 kB │ gzip:   0.56 kB
+dist/assets/Badge-HmWxKdd7.js                                 1.07 kB │ gzip:   0.57 kB
+dist/assets/utils-Dwy4ZaMj.js                                 1.44 kB │ gzip:   0.64 kB
+dist/assets/constants-DZb2O3uF.js                             1.49 kB │ gzip:   0.81 kB
+dist/assets/StageView-D5FrgM0y.js                             1.97 kB │ gzip:   0.94 kB
+dist/assets/csv-export-B9BrBwrl.js                            2.04 kB │ gzip:   1.24 kB
+dist/assets/Profile-BX0zjIOr.js                               3.58 kB │ gzip:   1.49 kB
+dist/assets/Login-C0DClWT2.js                                 4.82 kB │ gzip:   1.75 kB
+dist/assets/timeline-CAmPOMpM.js                              6.73 kB │ gzip:   2.73 kB
+dist/assets/Dashboard-DObvWaVF.js                             8.58 kB │ gzip:   2.25 kB
+dist/assets/Register-DzHluxNM.js                             10.99 kB │ gzip:   2.71 kB
+dist/assets/Settings-DrcisS6m.js                             11.98 kB │ gzip:   3.44 kB
+dist/assets/scene-workspace-BV06YQsg.js                      14.54 kB │ gzip:   5.00 kB
+dist/assets/Incidents-B82RExUT.js                            16.25 kB │ gzip:   4.58 kB
+dist/assets/Events-4S2hxFWD.js                               17.21 kB │ gzip:   5.07 kB
+dist/assets/Team-DXzFPIEu.js                                 18.28 kB │ gzip:   4.99 kB
+dist/assets/Equipment-B6sZjfNV.js                            27.44 kB │ gzip:   6.35 kB
+dist/assets/SceneEditor-DxR129fj.js                          46.58 kB │ gzip:  12.07 kB
+dist/assets/HdEnvironment-z57hWT5c.js                        53.80 kB │ gzip:  19.38 kB
+dist/assets/PostProcessingEffects-Dy-njys8.js                68.14 kB │ gzip:  16.53 kB
+dist/assets/index-CqvvMufE.js                               292.99 kB │ gzip:  94.28 kB
+dist/assets/EditorCanvas-DzHFF_8_.js                        939.25 kB │ gzip: 253.17 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 12.66s
+EXIT=0

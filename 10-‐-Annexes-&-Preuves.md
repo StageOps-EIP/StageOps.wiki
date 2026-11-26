@@ -101,3 +101,15 @@ Créer une convention stable :
 Et lier les images depuis les pages wiki avec :
 ```md
 ![Titre de la capture](../docs/images/m4/throughput_comparison.png)
+```
+
+---
+
+## 8. Preuves Web datées (captures, validations)
+
+Dossiers sous `images/preuves/` du Wiki, un par sujet, nommés `<AAAA-MM-JJ>-<sujet>`. Le registre `.preuves/commits-documentes.txt` liste les commits du dépôt Web déjà documentés.
+
+| Dossier | Contenu | Page |
+| --- | --- | --- |
+| `2026-11-02-refonte-rideau/` | Captures avant (`0d70257`) / après (`97ad1c3`) de la refonte Rideau : vue générale, parc matériel, incidents, détail d'incident, vue générale mobile | [Refonte Rideau](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Refonte-Rideau) |
+| `2026-11-26-tests-utilisateurs/` | Captures V0 (`b8ae18f`) / V1 (`97ad1c3`) du parcours prioritaire ; `validate.txt` de la branche `docs/41-protocole-test-ux` | [Tests utilisateurs Web](https://github.com/StageOps-EIP/StageOps/wiki/Tests-utilisateurs-Web) |

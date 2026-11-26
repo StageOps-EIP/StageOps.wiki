@@ -32,6 +32,7 @@ Le wiki regroupe :
 - [Décisions UX et accessibilité Web — historique versionné](https://github.com/StageOps-EIP/StageOps/wiki/Decisions-UX-et-accessibilite-Web)
 - [Feature Web - Gestion cohérente des incidents](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Gestion-coh%C3%A9rente-des-incidents)
 - [Feature Web - Export CSV opérationnel](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Export-CSV-operationnel)
+- [Tests utilisateurs Web — protocole du round 1, versions V0 / V1](https://github.com/StageOps-EIP/StageOps/wiki/Tests-utilisateurs-Web)
 - [Feature Web - Architecture de la scène 3D](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Architecture-de-la-scene-3D)
 - [Feature Web - Conduite 3D (prévisualisation)](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Conduite-3D)
 - [Feature Web - Rendu 3D : performances, réalisme et qualité adaptative](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Rendu-3D)

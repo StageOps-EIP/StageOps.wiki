@@ -1,0 +1,50 @@
+# Commits du dépôt StageOps-web-app déjà documentés dans ce Wiki (sha date sujet). Initialisé le 2026-11-26 avec l historique jusqu à 0d70257 (02/11/2026).
+7f399f5027fddb8f60888984f159a3ca17e52c18 2026-11-26 docs(ux): faire de la V0 le prototype de septembre (b8ae18f)
+4579eb54aa544f4b5ce08a39457bc9f7e039809a 2026-11-26 docs(ux): ajouter les captures datées de la V1 (DA Rideau)
+fb3689e4a1fd5342a713311995763b8a4133d70d 2026-11-26 docs(ux): préparer le round 1 de tests utilisateurs et figer la V0
+97ad1c3d0c19815fc3e9b14aa67cd6becb192518 2026-11-02 Merge pull request #7 from StageOps-EIP/feat/rideau-design
+f825198afb9a29c772d8dd4e2fcb575d67634859 2026-11-02 feat(ui): refondre l’interface Rideau autour des usages de régie
+c025da61c8513c64ef9c2eae725f01c6d6e5bf7f 2026-11-02 style(ui): keep Rideau light theme only
+70a66e39ca09075667fa8e0c3ad4d1da4e757936 2026-11-02 style(ui): remove legacy cyan styling from work screens
+9bffc91bf0882cc93dfa4ca96d7d3e5160717a5c 2026-11-02 docs(ui): link Rideau design guidance
+c088d749cc9ddc15b36bad01ee4175e3209694fa 2026-11-02 docs(ui): record Rideau design system and reference
+21cf060118f2af42e7675b984a581bc30de3f59e 2026-11-02 feat(ui): adopt Rideau visual direction
+0d70257b0bc9076ca4d5c2438a69b2007e9b5f08 2026-11-02 Merge pull request #5 from StageOps-EIP/refactor/34-rendu-3d
+02ccfd0358196e5ec7bb75389a6ce723cf28afd0 2026-11-02 Merge pull request #4 from StageOps-EIP/feat/27-conduite-3d
+84dad4b5d07445d7bf53e31a92609c5fc6af959c 2026-10-16 Merge pull request #6 from StageOps-EIP/review-35-render-fixes
+dd145b461afaa958888c6c8878686551b098133a 2026-10-16 fix(scene): reset quality sampling at interaction boundaries
+e9b9afbb7686966e97ebf3beefe5adbd4fd92a4f 2026-10-16 fix(scene): stabilize auto quality and preserve rendered exports
+aac62f0b8ce06f38fd584b08834073b12cddfe5b 2026-10-16 docs(scene): document the cue sheet and the 3D renderer, record ADR-003
+5cffa5e740aec3430de24c6237cc8060a691eba9 2026-10-16 refactor(scene): rework the 3D renderer for speed and realism
+d07fc9ec2d6b67311fd32021f5105d34497510be 2026-10-16 feat(scene): add the Conduite panel with playback and pause editing (WIP)
+734c9efcea4e70b91de75e66304470533a66f447 2026-10-16 feat(scene): model the cue sheet and compute the scene at any time
+f1b3e9d5328e3d92fd7c9137758b6fc8fd204534 2026-10-16 feat(scene): add simple mannequins, chairs and tables to the 3D scene
+2d5e290421ac19023a1177e374cc04b314cf9dfe 2026-10-16 Merge pull request #3 from StageOps-EIP/refactor/26-scene-3d-architecture
+49a2ed236b27d35348153200a8e1cf7a227cfaa2 2026-10-16 docs(scene): document the 3D scene architecture and record ADR-002
+f6f497fa94f7b8d9633568a1fd57b4ddffdb74f5 2026-10-16 refactor(scene): drive the stage view and editor from the scene store
+d2305ccaf8e40b62765208609f3fe0bab260597d 2026-10-16 feat(scene): persist the scene through a validated repository port
+f9bf00ebb078b793a6a8ad67e387bd845dd15ea8 2026-10-16 feat(scene): model the 3D scene and its undo history in the domain
+c48dd8a41234d39eebb7b61db8df7c51b67b4968 2026-10-15 docs(web): record architecture adoption and stack decision policy
+e1208e249b579cfb4231de05a3f088c6b90730ad 2026-10-15 Merge PR #2: solidify Web architecture
+5346a463fc050fd3c93519abb84d6482fca25202 2026-10-15 refactor(web): isolate workspace architecture and lazy routes
+cc660f0fe7ccc99cf73e38d731dfe1f6a37debcd 2026-10-05 feat(export): add operational CSV downloads
+1c5b8b19fa2e756f962cc45cebda9d4cbc472207 2026-10-02 fix(product): replace demo mode with operational workspace
+f83bd7a09c4273a053a0bd373cbccc93ec24893b 2026-10-02 docs(demo): add reproducible incident walkthrough
+4669f5c8d18279ea179fbc2c7c11133d5af7417a 2026-10-02 feat(demo): persist shared operational state
+1890ad52412ddfd3e7a25cf6dfe9767ad6d94b10 2026-09-27 refactor(ui): give StageOps an editorial stage identity
+fd4d527cbbe9ce5af47d5de1e90195c12d134716 2026-09-25 refactor(ui): shape StageOps as a control workstation
+07ff035cb0cb0fd271c50539c48d701a3be90fd8 2026-09-25 refactor(scene): prioritize the 3d workspace
+9e71c2e53ad131d50a84531bbd9ed018170a52bf 2026-09-25 refactor(workflows): improve operational screens
+2f1193110309de7c7875212f5c43803f543fa1f2 2026-09-25 refactor(ui): establish professional application shell
+c88f5df71834ca898763defb67fad71fb55a56ad 2026-09-25 feat(ui): adopt stage-control visual language
+148a49982185e61a85de2483ed5e124d4b42db73 2026-09-25 refactor(brand): integrate transparent StageOps mark
+3b654b5fd8b188fff0ae728f108f7557ec001bc0 2026-09-25 docs: document guest dashboard access
+e1b22a0c82553c0e08a970db7d9f895cccf7b409 2026-09-25 feat(ui): redesign operational workflows
+b6889a8dab06ae170ec4f55c7c15740757381a93 2026-09-25 feat(navigation): add responsive guest application shell
+15b0321f5f26feacd322a596a002ae5adb655c52 2026-09-25 feat(brand): establish StageOps visual identity
+b8ae18f7c10c5a385d93120c1a8f7ea7324900e5 2026-09-24 fix: make local development stack runnable
+f72b47f65bd2cff124327343a5c7114856ad7386 2026-04-30 [-] remove lock.json from useless file
+f05cb907a54bf6bfe62fbcb33447d9fc1bc6dbf3 2026-03-10 Prototype (#1)
+31b7840f1defe4adc103bc7263692b9ebaf4cb75 2026-02-11 Revise README for StageOps Web App
+277f8bbcdeb437a13cbd383a51dfecf5799bd438 2026-02-11 Revise README with project details and objectives
+178b83fa05175b4b124ff7115c7a1d4637a2cb8f 2026-02-11 Initial commit

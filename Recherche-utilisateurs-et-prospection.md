@@ -55,4 +55,6 @@ Après chaque test, noter le parcours demandé, les difficultés observées, la 
 
 ## Prochain résultat attendu
 
+Le protocole, les scénarios et les versions de référence des tests sont prêts : voir [Tests utilisateurs Web](https://github.com/StageOps-EIP/StageOps/wiki/Tests-utilisateurs-Web).
+
 Obtenir les premières réponses, planifier des échanges de 15 minutes, tester un parcours de suivi du matériel ou des incidents, puis publier ici les problèmes observés et les changements réalisés. Mettre à jour les chiffres uniquement à partir de preuves vérifiées.

@@ -77,7 +77,32 @@ Trace chronologique du travail réalisé sur StageOps : ce qui a été fait, les
 - Issues #26, #28, #29, #30, #31 et #35 fermées et passées en Done dans le Project ; l’epic #27 reste ouverte (#32, #33) et l’issue #34 reste en revue jusqu’aux mesures sur PC réels.
 - Pages mises à jour : [Conduite 3D](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Conduite-3D), [Rendu 3D](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Rendu-3D), [Corrections rendu 3D](https://github.com/StageOps-EIP/StageOps/wiki/Corrections-rendu-3D).
 
+**Intégré : refonte Rideau (Illan MASTEY)**
+- Six commits d'Illan (`21cf060`, `c088d74`, `9bffc91`, `70a66e3`, `c025da6`, `f825198`) : direction artistique Rideau, thème clair unique, styles cyan retirés, en-tête commun avec signalement direct, Vue générale recentrée.
+- [PR Web #7](https://github.com/StageOps-EIP/StageOps-web-app/pull/7) ouverte par Shundays06, approuvée et fusionnée sur `main` par Hugo (`97ad1c3`) ; CI verte sur la branche et sur `main` (run 41452833250).
+- Captures avant/après ajoutées le 26/11 : [Refonte Rideau](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Refonte-Rideau#captures-avant--après).
+
 **Suite**
 1. Mesurer le rendu sur un portable de bureau sans carte graphique et sur un PC fixe, puis passer #34 en Done.
 2. Export de la conduite (#32) et lien avec l’inventaire et les incidents (#33).
 3. Constats du 02/10 toujours ouverts : premier compte régisseur général, routes `/sync` du Mobile, incidents Web branchés sur l’API.
+
+---
+
+## 26/11/2026 — Préparation du round 1 de tests utilisateurs (Hugo)
+
+**Fait**
+- Dossier `docs/ux/` dans le dépôt Web pour [#41](https://github.com/StageOps-EIP/StageOps/issues/41) : trois scénarios d'usage, parcours prioritaire (plateau 3D → équipement HS → incident → assignation), protocole d'une session de 30 minutes, fiche de test anonymisée, suivi des versions V0 → V3.
+- Versions de référence figées : V0 = prototype `b8ae18f` (24/09), V1 = Rideau `97ad1c3` (02/11) ; 19 captures datées par version.
+- Constat : la 3D n'est pas reliée à l'inventaire (#33) et un incident ne peut pas être assigné. Le protocole garde ces étapes pour mesurer ce que les testeurs attendent.
+- Correction en cours de journée : la V0 avait d'abord été fixée à `0d70257`, déjà refondu ; elle est passée au prototype de septembre.
+
+**Preuves**
+- Commits `fb3689e`, `4579eb5`, `7f399f5` ; [PR Web #10](https://github.com/StageOps-EIP/StageOps-web-app/pull/10) en relecture ; CI verte sur les trois pushes.
+- `npm run validate` (Node 24) : 74 tests, lint, types, build ; [validate.txt](https://raw.githubusercontent.com/wiki/StageOps-EIP/StageOps/images/preuves/2026-11-26-tests-utilisateurs/validate.txt).
+- Captures V0 / V1 : [Tests utilisateurs Web](https://github.com/StageOps-EIP/StageOps/wiki/Tests-utilisateurs-Web).
+
+**Suite**
+1. Relecture et fusion de la PR #10.
+2. Choisir l'accès des testeurs (URL de prévisualisation ou contrôle à distance), puis mener au moins trois sessions.
+3. Ouvrir une issue par difficulté observée ; prévoir un champ d'assignation d'incident si les tests le confirment.
