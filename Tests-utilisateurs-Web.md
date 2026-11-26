@@ -6,8 +6,8 @@ La prospection des testeurs est suivie dans [Recherche utilisateurs et prospecti
 
 ## État
 
-- Documents dans le dépôt Web, dossier [`docs/ux/`](https://github.com/StageOps-EIP/StageOps-web-app/tree/docs/41-protocole-test-ux/docs/ux), proposés par [la PR Web #10](https://github.com/StageOps-EIP/StageOps-web-app/pull/10) (HugoJanow). La PR est **en relecture, non fusionnée**.
-- CI verte sur les trois commits de la branche `docs/41-protocole-test-ux`.
+- Documents dans le dépôt Web, dossier [`docs/ux/`](https://github.com/StageOps-EIP/StageOps-web-app/tree/72fc772ba41556e5f9ad276acfd7cf5aeff3d9f4/docs/ux), proposés par [la PR Web #10](https://github.com/StageOps-EIP/StageOps-web-app/pull/10) (HugoJanow). La PR est **en relecture, non fusionnée**.
+- CI verte sur les trois pushes de la branche `docs/41-protocole-test-ux`, puis sur sa tête `72fc772` après nettoyage de l’historique ([run](https://github.com/StageOps-EIP/StageOps-web-app/actions/runs/45789688058)).
 - Tests réalisés : 0. L'issue #41 reste ouverte.
 
 ## Contenu
@@ -58,7 +58,7 @@ Ce que montrent les captures de la V0 : pas de mise en page mobile (le menu occu
 
 ## Preuves
 
-- Validation de la branche (commit `7f399f5`, Node 24) : architecture, **74 tests** réussis, lint, types et build ; chunk d'entrée 292,99 Ko (94,28 Ko gzip). Sortie complète : [validate.txt](https://raw.githubusercontent.com/wiki/StageOps-EIP/StageOps/images/preuves/2026-11-26-tests-utilisateurs/validate.txt). Aucun code applicatif n'est modifié.
+- Validation de la branche (commit `7f399f5`, devenu `72fc772` après nettoyage de l’historique, code identique ; Node 24) : architecture, **74 tests** réussis, lint, types et build ; chunk d'entrée 292,99 Ko (94,28 Ko gzip). Sortie complète : [validate.txt](https://raw.githubusercontent.com/wiki/StageOps-EIP/StageOps/images/preuves/2026-11-26-tests-utilisateurs/validate.txt). Aucun code applicatif n'est modifié.
 - CI GitHub Actions verte sur les trois pushes de la branche (runs 45781861179, 45782386711, 45785325286).
 - Captures : dossier `images/preuves/2026-11-26-tests-utilisateurs/` du Wiki et `docs/ux/v0`, `docs/ux/v1` du dépôt Web.
 
@@ -66,9 +66,9 @@ Ce que montrent les captures de la V0 : pas de mise en page mobile (le menu occu
 
 | Commit | Sujet |
 | --- | --- |
-| [`fb3689e`](https://github.com/StageOps-EIP/StageOps-web-app/commit/fb3689e4a1fd5342a713311995763b8a4133d70d) | docs(ux): préparer le round 1 de tests utilisateurs et figer la V0 |
-| [`4579eb5`](https://github.com/StageOps-EIP/StageOps-web-app/commit/4579eb54aa544f4b5ce08a39457bc9f7e039809a) | docs(ux): ajouter les captures datées de la V1 (DA Rideau) |
-| [`7f399f5`](https://github.com/StageOps-EIP/StageOps-web-app/commit/7f399f5027fddb8f60888984f159a3ca17e52c18) | docs(ux): faire de la V0 le prototype de septembre (b8ae18f) |
+| [`fe0b436`](https://github.com/StageOps-EIP/StageOps-web-app/commit/fe0b436976e5deca4753de09b00fe989c2304931) | docs(ux): préparer le round 1 de tests utilisateurs et figer la V0 |
+| [`c3e20a4`](https://github.com/StageOps-EIP/StageOps-web-app/commit/c3e20a4d217540513cf541d81eef4c1887b2c72b) | docs(ux): ajouter les captures datées de la V1 (DA Rideau) |
+| [`72fc772`](https://github.com/StageOps-EIP/StageOps-web-app/commit/72fc772ba41556e5f9ad276acfd7cf5aeff3d9f4) | docs(ux): faire de la V0 le prototype de septembre (b8ae18f) |
 
 Le premier commit prenait `0d70257` comme V0 ; c'était déjà une version refondue. Le troisième corrige ce choix.
 

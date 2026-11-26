@@ -1,7 +1,7 @@
 # Commits du dépôt StageOps-web-app déjà documentés dans ce Wiki (sha date sujet). Initialisé le 2026-11-26 avec l historique jusqu à 0d70257 (02/11/2026).
-7f399f5027fddb8f60888984f159a3ca17e52c18 2026-11-26 docs(ux): faire de la V0 le prototype de septembre (b8ae18f)
-4579eb54aa544f4b5ce08a39457bc9f7e039809a 2026-11-26 docs(ux): ajouter les captures datées de la V1 (DA Rideau)
-fb3689e4a1fd5342a713311995763b8a4133d70d 2026-11-26 docs(ux): préparer le round 1 de tests utilisateurs et figer la V0
+72fc772ba41556e5f9ad276acfd7cf5aeff3d9f4 2026-11-26 docs(ux): faire de la V0 le prototype de septembre (b8ae18f)
+c3e20a4d217540513cf541d81eef4c1887b2c72b 2026-11-26 docs(ux): ajouter les captures datées de la V1 (DA Rideau)
+fe0b436976e5deca4753de09b00fe989c2304931 2026-11-26 docs(ux): préparer le round 1 de tests utilisateurs et figer la V0
 97ad1c3d0c19815fc3e9b14aa67cd6becb192518 2026-11-02 Merge pull request #7 from StageOps-EIP/feat/rideau-design
 f825198afb9a29c772d8dd4e2fcb575d67634859 2026-11-02 feat(ui): refondre l’interface Rideau autour des usages de régie
 c025da61c8513c64ef9c2eae725f01c6d6e5bf7f 2026-11-02 style(ui): keep Rideau light theme only

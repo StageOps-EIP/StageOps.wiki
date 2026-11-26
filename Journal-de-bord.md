@@ -98,7 +98,7 @@ Trace chronologique du travail réalisé sur StageOps : ce qui a été fait, les
 - Correction en cours de journée : la V0 avait d'abord été fixée à `0d70257`, déjà refondu ; elle est passée au prototype de septembre.
 
 **Preuves**
-- Commits `fb3689e`, `4579eb5`, `7f399f5` ; [PR Web #10](https://github.com/StageOps-EIP/StageOps-web-app/pull/10) en relecture ; CI verte sur les trois pushes.
+- Commits `fe0b436`, `c3e20a4`, `72fc772` ; [PR Web #10](https://github.com/StageOps-EIP/StageOps-web-app/pull/10) en relecture ; CI verte sur les trois pushes.
 - `npm run validate` (Node 24) : 74 tests, lint, types, build ; [validate.txt](https://raw.githubusercontent.com/wiki/StageOps-EIP/StageOps/images/preuves/2026-11-26-tests-utilisateurs/validate.txt).
 - Captures V0 / V1 : [Tests utilisateurs Web](https://github.com/StageOps-EIP/StageOps/wiki/Tests-utilisateurs-Web).
 
