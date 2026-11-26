@@ -35,17 +35,17 @@ Les trois invitations ont ciblé des métiers complémentaires : régie généra
 
 | Indicateur | Valeur vérifiée |
 | --- | ---: |
-| Invitations LinkedIn personnalisées envoyées, toujours en attente | 3 |
-| Messages directs personnalisés envoyés à des contacts du réseau | 2 |
-| Profils métiers supplémentaires repérés, non contactés | 22 |
+| Invitations LinkedIn envoyées, toujours en attente | 7 (3 avec note, 4 sans note) |
+| Messages directs personnalisés envoyés | 4 |
+| Profils métiers du vivier supplémentaire encore non contactés | 16 |
 | Réponses documentées | 0 |
 | Entretiens réalisés | 0 |
 | Tests utilisateurs réalisés | 0 |
 | Bêta-testeurs actifs issus de cette démarche | 0 |
 
-Les deux messages directs ciblent une personne ayant travaillé comme technicien audiovisuel du spectacle et une personne organisant actuellement des événements. Ils présentent StageOps comme un projet gratuit, demandent un échange de 15 minutes sur les pratiques de terrain et proposent, si besoin, une mise en relation avec la régie. Les profils et messages exacts sont conservés dans le suivi privé. Les invitations personnalisées gratuites supplémentaires et les messages directs hors réseau nécessitent actuellement Premium sur le compte utilisé ; ne pas comptabiliser une recherche de profil comme un contact établi.
+Les quatre messages directs ciblent une personne ayant travaillé comme technicien audiovisuel du spectacle et trois personnes exerçant dans la régie, la coordination ou la logistique événementielle. Ils présentent StageOps comme un projet gratuit et demandent un échange de 15 minutes sur les pratiques de terrain. Les profils et messages exacts sont conservés dans le suivi privé. Les notes personnalisées supplémentaires ne sont plus disponibles gratuitement sur le compte utilisé ; certains profils hors réseau acceptent toutefois un message gratuit, à vérifier au cas par cas. Une invitation sans note ne doit pas être présentée comme un message personnalisé.
 
-Le vivier supplémentaire couvre direction technique de salle ou d'opéra, régie générale, parc instrumental, plateau, son, lumière et événementiel. Quatre profils repérés sont dans la région niçoise, ce qui peut faciliter un échange ou un test sur place. Cette liste constitue une base de qualification, pas une validation de leur disponibilité ni de leur intérêt.
+Le vivier initial de 22 profils couvre direction technique de salle ou d'opéra, régie générale, parc instrumental, plateau, son, lumière et événementiel. Six de ces profils ont fait l'objet d'une nouvelle démarche ; 16 restent à contacter. Trois profils du vivier sont basés à Nice et un autre en région Provence-Alpes-Côte d'Azur, ce qui peut faciliter un échange ou un test sur place. Cette liste constitue une base de qualification, pas une validation de leur disponibilité ni de leur intérêt.
 
 ## Méthode commune à l'équipe
 
