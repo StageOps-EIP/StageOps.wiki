@@ -51,7 +51,7 @@ Le vivier initial de 22 profils couvre direction technique de salle ou d'opéra,
 
 | Indicateur | Valeur vérifiée |
 | --- | ---: |
-| Invitations LinkedIn envoyées, en attente | 8 (3 avec note, 5 sans note) |
+| Invitations LinkedIn envoyées au total | 8 (3 avec note, 5 sans note) |
 | Messages directs personnalisés envoyés | 5 |
 | Profils du vivier initial encore sans démarche documentée | 14 sur 22 |
 | Réponses documentées | 0 |
