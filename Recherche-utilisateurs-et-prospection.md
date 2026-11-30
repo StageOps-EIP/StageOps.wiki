@@ -47,6 +47,21 @@ Les quatre messages directs ciblent une personne ayant travaillé comme technici
 
 Le vivier initial de 22 profils couvre direction technique de salle ou d'opéra, régie générale, parc instrumental, plateau, son, lumière et événementiel. Six de ces profils ont fait l'objet d'une nouvelle démarche ; 16 restent à contacter. Trois profils du vivier sont basés à Nice et un autre en région Provence-Alpes-Côte d'Azur, ce qui peut faciliter un échange ou un test sur place. Cette liste constitue une base de qualification, pas une validation de leur disponibilité ni de leur intérêt.
 
+## Suivi — 30 novembre 2026
+
+| Indicateur | Valeur vérifiée |
+| --- | ---: |
+| Invitations LinkedIn envoyées, en attente | 8 (3 avec note, 5 sans note) |
+| Messages directs personnalisés envoyés | 5 |
+| Profils du vivier initial encore sans démarche documentée | 14 sur 22 |
+| Réponses documentées | 0 |
+| Entretiens et tests utilisateurs réalisés | 0 |
+| Bêta-testeurs actifs issus de cette démarche | 0 |
+
+Une invitation supplémentaire a été envoyée à un régisseur son intermittent. Un message direct gratuit a été envoyé à une professionnelle de régie générale pour demander un échange de 15 minutes ou quelques réponses écrites. Les envois ont été vérifiés dans LinkedIn ; aucune réponse n'a été observée dans les conversations consultées. Le suivi nominatif et les textes exacts restent dans le journal privé.
+
+Le compte LinkedIn a épuisé ses notes d'invitation gratuites et certains messages vers des personnes hors réseau nécessitent Premium. La prospection reste ciblée : vérifier le métier et l'absence de doublon, privilégier un message gratuit lorsqu'il est proposé, puis attendre les réponses. Une invitation sans note ne vaut pas message ni accord pour un entretien. Le recrutement est suivi dans [#44](https://github.com/StageOps-EIP/StageOps/issues/44), distinct des [tests de parcours #41](https://github.com/StageOps-EIP/StageOps/issues/41).
+
 ## Méthode commune à l'équipe
 
 Chaque membre contribue à la recherche de contacts, mène au moins un échange métier, participe à un test et consigne les observations. Le suivi privé évite les doublons et contient, pour chaque contact, la personne qui le suit, le canal, la date, l'état, la réponse et la prochaine action.
