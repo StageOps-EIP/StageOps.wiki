@@ -14,6 +14,7 @@ Le wiki regroupe :
 - **Documentation des fonctionnalités livrées**
 - **Méthodologie et traçabilité du développement**
 - **Direction artistique (identité visuelle Rideau Rubis)**
+- **Maquettes Figma (site vitrine, application web et mobile, iconographie)**
 - **Infrastructure d'hébergement (benchmark VPS)**
 - **Audit fonctionnel (M5)**
 - **Benchmarks techniques (M1, M2, M3, M4)**
@@ -27,6 +28,7 @@ Le wiki regroupe :
 - [Architecture Web et règles de contribution](https://github.com/StageOps-EIP/StageOps/wiki/Architecture-Web)
 - [Migration PouchDB / CouchDB — état réel et plan](https://github.com/StageOps-EIP/StageOps/wiki/Migration-PouchDB-CouchDB)
 - [Direction artistique — Rideau Rubis](https://github.com/StageOps-EIP/StageOps/wiki/Direction-artistique)
+- [Maquettes Figma — site vitrine et produit](https://github.com/StageOps-EIP/StageOps/wiki/Maquettes-Figma)
 - [Benchmark VPS OVHcloud — hébergement du backend](https://github.com/StageOps-EIP/StageOps/wiki/Benchmark-VPS-OVHcloud)
 - [Feature Web - Refonte Rideau](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Refonte-Rideau)
 - [Décisions UX et accessibilité Web — historique versionné](https://github.com/StageOps-EIP/StageOps/wiki/Decisions-UX-et-accessibilite-Web)
