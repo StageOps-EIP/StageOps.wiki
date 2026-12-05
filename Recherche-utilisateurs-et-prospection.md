@@ -62,6 +62,19 @@ Une invitation supplémentaire a été envoyée à un régisseur son intermitten
 
 Le compte LinkedIn a épuisé ses notes d'invitation gratuites et certains messages vers des personnes hors réseau nécessitent Premium. La prospection reste ciblée : vérifier le métier et l'absence de doublon, privilégier un message gratuit lorsqu'il est proposé, puis attendre les réponses. Une invitation sans note ne vaut pas message ni accord pour un entretien. Le recrutement est suivi dans [#44](https://github.com/StageOps-EIP/StageOps/issues/44), distinct des [tests de parcours #41](https://github.com/StageOps-EIP/StageOps/issues/41).
 
+## Suivi — 1er décembre 2026
+
+| Indicateur | Valeur vérifiée |
+| --- | ---: |
+| Invitations LinkedIn envoyées au total | 8 |
+| Messages directs personnalisés envoyés | 5 |
+| Réponses documentées | 1 |
+| Entretiens réalisés | 0 |
+| Tests utilisateurs réalisés | 0 |
+| Bêta-testeurs actifs issus de cette démarche | 0 |
+
+Une professionnelle de la régie a répondu favorablement à une proposition d'échange et suggéré une possible mise en relation avec une autre équipe. Un appel a été proposé pour la semaine suivante, sans créneau confirmé. Cette réponse est une ouverture à la discussion ; elle ne constitue ni un entretien réalisé, ni un test, ni un partenariat. Son identité, ses coordonnées et ses messages restent dans le suivi privé. Le prochain résultat vérifiable sera un échange effectivement tenu et ses enseignements anonymisés.
+
 ## Méthode commune à l'équipe
 
 Chaque membre contribue à la recherche de contacts, mène au moins un échange métier, participe à un test et consigne les observations. Le suivi privé évite les doublons et contient, pour chaque contact, la personne qui le suit, le canal, la date, l'état, la réponse et la prochaine action.
