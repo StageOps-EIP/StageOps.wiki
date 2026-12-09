@@ -83,3 +83,74 @@ Chaque étape doit devenir une issue du [GitHub Project](https://github.com/orgs
 ## Historique des décisions
 
 - **2026-10-15** — la décision PouchDB/CouchDB est maintenue ; la documentation distingue désormais la cible de l'état réel du code.
+
+----
+
+## Résultat de l'essai sur le téléphone (issue #21, décembre 2026)
+
+### Ce qu'on voulait savoir
+
+PouchDB fonctionne-t-il dans l'application mobile (Expo SDK 58, React Native 0.88), sur un vrai
+téléphone ? Et se synchronise-t-il avec CouchDB ?
+
+### Comment on a testé
+
+- **Code** : branche d'essai `chore/21-essai-pouchdb` du dépôt mobile, jamais mergée. Un écran
+  de test caché, accessible depuis les Réglages.
+- **Téléphone** : un iPhone, avec l'application lancée dans Expo Go.
+- **Serveur** : un CouchDB 3.5.2 lancé dans Docker sur le PC (même version que le backend), avec
+  une base de test « essai », sur le Wi-Fi local. Le serveur StageOps n'a pas été utilisé : sa
+  passerelle de réplication n'existe pas encore.
+- **Stockage dans le téléphone** : PouchDB 9, avec l'adaptateur `pouchdb-adapter-generic-sqlite`
+  (0.1.2) et son pilote `pouchdb-sqlite-driver-expo` (0.1.0), qui s'appuie sur `expo-sqlite`.
+
+### Résultats
+
+| Test | Résultat |
+|---|---|
+| PouchDB démarre dans Expo Go | ✅ |
+| Une fiche créée sur le téléphone arrive sur le serveur | ✅ |
+| Une fiche créée sur le serveur arrive toute seule sur le téléphone, en quelques secondes | ✅ |
+| Hors ligne, on continue d'écrire ; au retour du réseau, tout part tout seul | ✅ |
+| Les données restent après la fermeture de l'application | ✅ |
+| Même fiche modifiée des deux côtés : conflit détecté, même version gagnante partout | ✅ |
+| Conflit résolu (garder une version ou l'autre) : les deux côtés retombent d'accord | ✅ |
+| 1 000 fiches créées sur le téléphone | 272 ms |
+| Envoi au serveur, puis re-téléchargement, de quelques milliers de fiches | environ 400 ms chacun |
+
+Les temps sont indicatifs : Wi-Fi local, mesurés jusqu'au moment où la synchronisation se
+déclare à jour.
+
+### Points d'attention
+
+- **L'adaptateur `expo-sqlite` est fragile** : très récent (0.1), prévu pour Expo SDK 57 (il a
+  fallu forcer son installation avec la 58), maintenu par une seule personne, et son dépôt
+  GitHub n'est plus accessible.
+- **L'adaptateur le plus répandu**, `pouchdb-adapter-react-native-sqlite` (craftzdog), utilise
+  des modules natifs absents d'Expo Go : il demande un development build, donc une licence
+  Apple pour nos iPhones.
+- **PouchDB a besoin de deux compléments** dans l'application : un générateur de nombres
+  aléatoires (fourni par `expo-crypto`) et le module `events`.
+- **En cas de conflit**, CouchDB choisit seul une version gagnante, sans regarder le contenu, et
+  garde l'autre de côté. C'est à l'application de montrer les deux versions et de trancher (voir
+  l'ADR-0002 du backend).
+
+### Pas encore vérifié
+
+- Android.
+- Les photos jointes aux incidents : l'adaptateur de craftzdog signale des blocages possibles
+  des pièces jointes sur React Native.
+- La synchronisation avec le vrai serveur StageOps : passerelle de réplication, filtrage par
+  théâtre et par projet, authentification.
+- Le fonctionnement prévu par l'ADR-0002 : les modifications du téléphone envoyées à l'API Go
+  plutôt que répliquées directement.
+- Des volumes réalistes sur réseau mobile (4G, coupures fréquentes).
+
+### Recommandation
+
+1. Continuer la migration vers PouchDB sans attendre le development build.
+2. Garder une copie de l'adaptateur `expo-sqlite` dans l'organisation StageOps avant de
+   l'utiliser dans l'application.
+3. Réévaluer l'adaptateur de craftzdog quand le development build sera disponible.
+4. Avec l'équipe backend : ouvrir la passerelle de réplication et arrêter le contrat de
+   l'ADR-0002.
