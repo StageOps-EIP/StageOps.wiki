@@ -97,6 +97,13 @@ Un projecteur ou un objet de la scène peut représenter un équipement de l’i
 
 Détail technique : section « Lien scène / inventaire » d’[ARCHITECTURE.md](https://github.com/StageOps-EIP/StageOps-web-app/blob/feat/33-conduite-inventaire/ARCHITECTURE.md).
 
+## Impression et export de la conduite (#32, PR Web #12, en revue)
+
+- **Accès** : lien « Imprimer / CSV » dans la barre de transport de la conduite (éditeur, mode Conduite), qui ouvre `/editor/conduite`.
+- **Feuille imprimable** : n° de cue, minute, libellé, note et changements de chaque élément avec leur transition, en noir sur blanc, A4 paysage. Les boutons ne sont pas imprimés. Pour obtenir un PDF, choisir « Enregistrer en PDF » dans la boîte d’impression du navigateur (aucune bibliothèque PDF ajoutée).
+- **CSV** : une ligne par changement (colonnes N° cue, Minute, Libellé, Note, Élément, Type, Changement, Transition), mêmes règles d’échappement et de protection contre les formules que l’export du matériel et des incidents (#21). Un cue sans changement garde sa ligne.
+- **Limites** : les alertes matériel de #33 ne sont pas reprises ; la mise en page papier est vérifiée à l’écran en mode impression, pas sur imprimante.
+
 ## Historique des décisions
 
 - 16/10/2026 — Recueil du besoin : conduite papier → moments clés, minute + numéro, coupe ou progressif, mannequins simples.
@@ -104,3 +111,4 @@ Détail technique : section « Lien scène / inventaire » d’[ARCHITECTURE.md]
 - 02/11/2026 — PR #4 approuvée par Shundays06 le 21/10 puis fusionnée sur `main` (merge `02ccfd0`).
 - 16/10/2026 — Le rendu 3D a été refondu avant de poursuivre (voir [Rendu 3D](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Rendu-3D)).
 - 11/12/2026 — #33 : la scène stocke seulement `equipmentId` et le statut est lu dans l’inventaire ; la scène ne dépend pas du workspace, le croisement se fait en présentation. PR Web #11 en revue, non fusionnée.
+- 11/12/2026 — #32 : le PDF passe par l’impression du navigateur plutôt qu’une bibliothèque (pas de dépendance à arbitrer) ; le CSV réutilise la sérialisation partagée. PR Web #12 en revue, non fusionnée.
