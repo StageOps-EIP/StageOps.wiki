@@ -84,9 +84,23 @@ Espace pour lecture/pause, boutons nommés (« Cue précédent », « Lecture »
 5. Pause à 00:10, déplacer Kevin vers l’avant-scène : Q1.5 apparaît ; relire.
 6. Réinitialiser : vider le stockage du site.
 
+## Lien avec l’inventaire (#33, PR Web #11, en revue)
+
+Un projecteur ou un objet de la scène peut représenter un équipement de l’inventaire ; un cue qui l’utilise alors que l’équipement est à vérifier, hors service, en réparation ou supprimé affiche une alerte.
+
+- **Lier** : sélectionner l’élément, champ « Équipement de l’inventaire » dans Propriétés. Une lumière se voit proposer le parc éclairage. Le statut, la fiche matériel et l’incident en cours sont accessibles depuis ce champ.
+- **Alerte** : sous chaque cue concerné dans la Conduite (un clic sélectionne l’élément), total dans l’en-tête et rappel sur le plateau.
+- **Règle** : un cue utilise un élément s’il est visible à sa minute, et allumé pour une lumière. Un cue qui l’éteint ne déclenche pas d’alerte ; un élément resté allumé est signalé à chaque cue suivant.
+- **Données** : la scène ne garde que l’identifiant ; le statut est toujours lu dans l’inventaire courant. Un lien vers un équipement supprimé est signalé. Un objet dupliqué repart sans lien.
+- **Limites** : le lien suit l’identifiant, pas le nom ; l’alerte ne bloque rien et n’est pas encore dans l’export de la conduite (#32).
+- **Démonstration** : lier « Spot jardin » à « Projecteur LED Robe BMFL » (hors service), créer un cue où il s’allume : l’alerte apparaît sous le cue ; délier la fait disparaître.
+
+Détail technique : section « Lien scène / inventaire » d’[ARCHITECTURE.md](https://github.com/StageOps-EIP/StageOps-web-app/blob/feat/33-conduite-inventaire/ARCHITECTURE.md).
+
 ## Historique des décisions
 
 - 16/10/2026 — Recueil du besoin : conduite papier → moments clés, minute + numéro, coupe ou progressif, mannequins simples.
 - 16/10/2026 — Un cue décrit l’**état atteint** (et non le début du mouvement) : c’est ce qui rend naturelle la correction « en pause » à n’importe quel instant.
 - 02/11/2026 — PR #4 approuvée par Shundays06 le 21/10 puis fusionnée sur `main` (merge `02ccfd0`).
 - 16/10/2026 — Le rendu 3D a été refondu avant de poursuivre (voir [Rendu 3D](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Rendu-3D)).
+- 11/12/2026 — #33 : la scène stocke seulement `equipmentId` et le statut est lu dans l’inventaire ; la scène ne dépend pas du workspace, le croisement se fait en présentation. PR Web #11 en revue, non fusionnée.
