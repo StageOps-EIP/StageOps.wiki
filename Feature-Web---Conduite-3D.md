@@ -112,3 +112,7 @@ Détail technique : section « Lien scène / inventaire » d’[ARCHITECTURE.md]
 - 16/10/2026 — Le rendu 3D a été refondu avant de poursuivre (voir [Rendu 3D](https://github.com/StageOps-EIP/StageOps/wiki/Feature-Web---Rendu-3D)).
 - 11/12/2026 — #33 : la scène stocke seulement `equipmentId` et le statut est lu dans l’inventaire ; la scène ne dépend pas du workspace, le croisement se fait en présentation. PR Web #11 en revue, non fusionnée.
 - 11/12/2026 — #32 : le PDF passe par l’impression du navigateur plutôt qu’une bibliothèque (pas de dépendance à arbitrer) ; le CSV réutilise la sérialisation partagée. PR Web #12 en revue, non fusionnée.
+
+## Plan de plateau (#51)
+
+À `/editor/plan` : vue de dessus cotée et imprimable de la scène, cue par cue, avec les distances à l’axe et au nez de scène, la hauteur des projecteurs, les déplacements entre deux cues et les équipements en panne. En revue, non fusionné.
